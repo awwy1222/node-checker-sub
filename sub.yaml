@@ -1,8 +1,8 @@
 # ============================================================
 #  本地实测节点订阅  (node-checker 自动生成,请勿手动修改)
 # ------------------------------------------------------------
-#  实测通过: 137 个   其中高速档: 8 个
-#  实测日期: 2026-11-29 15:11
+#  实测通过: 139 个   其中高速档: 12 个
+#  实测日期: 2026-11-29 19:10
 #
 #  节点名里的数字 = 本机实测结果(不是上游标注的):
 #    ⚡香港-01 | 12ms | 下载 67.2Mbps
@@ -27,8 +27,15 @@ geox-url:
   asn: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb
 geo-auto-update: false
 proxies:
+- name: 🇭🇰 香港 HKG 3 | 68ms | 下载 49.2Mbps
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
 - client-fingerprint: chrome
-  name: 🇭🇰 香港3@ripaojiedian | 67ms | 下载 7.6Mbps
+  name: 🇭🇰 香港3@ripaojiedian | 69ms | 下载 33.6Mbps
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -36,17 +43,15 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: ⚡🇭🇰HK_21.2MBs | 72ms | 下载 54.6Mbps
-  password: 0324fbc29561
-  port: 443
+- name: ⚡🇭🇰 香港 HKG | 75ms | 下载 69.6Mbps
   server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
+  port: 443
   type: anytls
-  udp: true
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
 - type: anytls
-  name: 🇭🇰_HK_香港_IPV4 | 77ms | 下载 19.1Mbps
+  name: 🇭🇰_HK_香港_IPV4 | 79ms | 下载 38.3Mbps
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
@@ -55,33 +60,7 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
   client-fingerprint: chrome
-- client-fingerprint: chrome
-  name: ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 35.7Mbps
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 24.7Mbps
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- type: anytls
-  name: 🇹🇼_TW_台湾_IPV4 (2) | 85ms | 下载 33.7Mbps
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼 台湾3@ripaojiedian | 89ms | 下载 7.9Mbps
+- name: ⚡🇹🇼 台湾3@ripaojiedian | 84ms | 下载 104.2Mbps
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -89,50 +68,104 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: ⚡🇭🇰 香港 HKG 3 | 96ms | 下载 44.1Mbps
+- client-fingerprint: chrome
+  name: ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 53.5Mbps
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- type: anytls
+  name: ⚡🇹🇼_TW_台湾_IPV4 (2) | 87ms | 下载 71.7Mbps
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 91ms | 下载 41.2Mbps
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: ⚡🇭🇰HK_21.2MBs | 92ms | 下载 68.8Mbps
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
-- name: 🇭🇰 香港 HKG | 97ms | 下载 25.0Mbps
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇰🇷KR-183.106.215.208-0… | 113ms | 下载 3.6Mbps
+  udp: true
+- name: 🇰🇷KR-183.106.215.208-0… | 114ms | 下载 3.0Mbps
   server: 183.106.215.208
   port: 1080
   type: socks5
   skip-cert-verify: false
-- name: 🇰🇷KR_13.8MBs | 127ms | 下载 25.4Mbps
+- name: ⚡🇰🇷KR_14.1MBs | 117ms | 下载 61.3Mbps
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-- name: 🇰🇷KR_14.1MBs | 135ms | 下载 18.6Mbps
+- name: ⚡🇰🇷KR_13.8MBs | 126ms | 下载 52.4Mbps
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-- name: IE_speednode_0010 | 185ms | 下载 3.1Mbps
+- type: anytls
+  name: 🇹🇼_TW_台湾_IPV4 | 138ms | 下载 3.8Mbps
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇹🇼 🇨🇳 台湾 TWN 2 | 169ms | 下载 15.6Mbps
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
+  udp: true
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: 🇮🇪IE_22.4MBsP002-260618 | 185ms | 下载 3.8Mbps
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: IE_speednode_0010 | 186ms | 下载 3.1Mbps
   port: 443
   server: 18.200.158.139
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: IE_speednode_0013 | 187ms | 下载 120.7Mbps
+- name: IE_speednode_0013 | 190ms | 下载 120.7Mbps
   port: 443
   server: 34.249.214.108
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇫🇷FR_42.4MBsR002-260618 | 188ms
+- name: 🇮🇪IE_21.2MBs | 192ms | 下载 8.0Mbps
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇫🇷FR_42.4MBsR002-260618 | 195ms
   port: 443
   server: 103.82.101.43
   skip-cert-verify: true
@@ -142,99 +175,41 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: IE_speednode_0009 | 191ms | 下载 37.6Mbps
+- name: 🇫🇷FR_21.6MBsR002-2606… | 196ms | 下载 46.7Mbps
   port: 443
-  server: 34.249.214.108
+  server: 82.66.235.221
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇮🇪IE_22.4MBsP002-260618 | 194ms | 下载 3.8Mbps
-  port: 443
-  server: 18.200.158.139
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_62.6MBsR002-260618 | 198ms
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: usgp1-cdn-route.couldflare-cdn.com
-  sni: usgp1-cdn-route.couldflare-cdn.com
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
   x-toolall-mihomo: true
-- name: 🇩🇪DE_31.8MBs | 201ms | 下载 136.6Mbps
+- name: ⚡node_6094 | 199ms | 下载 85.3Mbps
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇩🇪DE_31.8MBs | 203ms | 下载 136.6Mbps
   port: 443
   server: 87.106.223.158
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪DE_12.0MBs | 202ms | 下载 4.5Mbps
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_11.3MBs | 205ms
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: US_speednode_0027 | 207ms | 下载 8.4Mbps
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_13.4MBs | 208ms
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_31.5MBs | 209ms | 下载 4.7Mbps
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: hysteria2
-  name: ⚡🇫🇷_FR_法国_IPV6 | 210ms | 下载 59.2Mbps
-  server: 2001:bc8:32d7:17b::10
-  port: 22000
-  password: dongtaiwang.com
-  tls: true
-  servername: www.microsoft.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: FR_speednode_0011 | 211ms
+- name: FR_speednode_0011 | 207ms
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_42.5MBs | 211ms
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_11007KBs | 213ms
-  port: 443
-  server: 172.64.69.89
+- name: 🇫🇷FR_21009KBs | 212ms
+  port: 8090
+  server: 80.124.109.22
   skip-cert-verify: true
   tls: true
   type: http
@@ -248,16 +223,39 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_11.2MBsR002-260618 | 214ms | 下载 2.9Mbps
+- name: 🇩🇪DE_11.1MBs | 214ms | 下载 8.0Mbps
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sub_tag: R002-260618
+  tls: true
+  type: http
+- name: 🇩🇪DE_12.0MBs | 215ms | 下载 4.5Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_21.1MBsP002-260618 | 214ms | 下载 7.7Mbps
+- name: 🇩🇪DE_103.3MBs | 215ms | 下载 7.6Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_72.1MBs | 218ms
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇫🇷FR_32.2MBs | 218ms
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_21.3MBsP002-260618 | 219ms | 下载 3.4Mbps
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -266,32 +264,113 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_11.2MBs | 215ms
+- name: 🇩🇪DE_102.2MBs | 219ms | 下载 63.8Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_21.1MBsP002-260618 | 219ms | 下载 7.7Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_11.3MBs | 219ms
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_13.4MBs | 220ms
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_11.2MBsR002-260618 | 220ms | 下载 2.9Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_42.5MBs | 221ms
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_41.5MBsR002-260618 | 222ms | 下载 7.7Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_43.2MBs | 222ms | 下载 51.0Mbps
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+- name: ⚡node_5928 | 222ms | 下载 83.6Mbps
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸US_11.2MBs | 223ms
   port: 9002
   server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪DE_11.1MBs | 216ms | 下载 2.7Mbps
+- name: 🇺🇸US_11007KBs | 224ms
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪DE_103.3MBs | 217ms
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: DE_speednode_0004 | 217ms | 下载 91.4Mbps
-  port: 443
-  server: 213.109.163.119
+- name: FR_speednode_0007 | 224ms | 下载 29.0Mbps
+  port: 6103
+  server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_22.3MBs | 218ms | 下载 6.1Mbps
+- name: 🇩🇪DE_31.7MBs | 224ms
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US_speednode_0027 | 226ms | 下载 8.4Mbps
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇫🇷FR_51.5MBs | 228ms | 下载 34.5Mbps
+  port: 443
+  server: 141.94.16.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_22.3MBs | 229ms | 下载 6.1Mbps
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
@@ -299,13 +378,29 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_31.7MBs | 219ms
+- name: 🇩🇪DE_12.5MBs | 229ms | 下载 17.7Mbps
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sni: 172.64.68.89
+  tls: true
+  type: http
+- name: 🇩🇪DE_31.5MBs | 230ms | 下载 4.7Mbps
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪DE_83.0MBsP002-260618 | 222ms | 下载 4.4Mbps
+- name: 🇩🇪DE_63.3MBsR002-260618 | 230ms
+  port: 443
+  server: 87.106.223.158
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_83.0MBsP002-260618 | 230ms
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -315,82 +410,21 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_21.3MBs | 223ms | 下载 8.2Mbps
+- name: 🇩🇪DE_21.3MBs | 230ms | 下载 9.2Mbps
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   sni: 172.64.68.89
   tls: true
   type: http
-- name: 🇩🇪DE_72.1MBs | 223ms
+- name: IE_speednode_0009 | 236ms | 下载 37.6Mbps
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇫🇷FR_21009KBs | 227ms
-  port: 8090
-  server: 80.124.109.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_102.2MBs | 229ms | 下载 63.8Mbps
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇫🇷FR_51.5MBs | 229ms | 下载 34.5Mbps
-  port: 443
-  server: 141.94.16.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_32.2MBs | 230ms
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
-- name: 🇫🇷FR_32.2MBs | 231ms
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇮🇪IE_21.2MBs | 232ms | 下载 8.0Mbps
-  port: 443
-  server: 18.200.158.139
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: LV_speednode_0021 | 233ms
-  port: 443
-  server: 185.219.159.16
+  server: 34.249.214.108
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇫🇷FR_21.6MBsR002-2606… | 237ms | 下载 46.7Mbps
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: ⚡node_6094 | 243ms | 下载 114.2Mbps
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇩🇪DE_63.3MBsR002-260618 | 245ms
+- name: 🇩🇪DE_82.6MBsR002-260618 | 239ms | 下载 6.4Mbps
   port: 443
   server: 87.106.223.158
   skip-cert-verify: true
@@ -399,23 +433,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇩🇪DE_82.6MBsR002-260618 | 246ms | 下载 6.4Mbps
-  port: 443
-  server: 87.106.223.158
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US_speednode_0040 | 247ms | 下载 54.4Mbps
-  port: 443
-  server: 38.247.141.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ⚡node_5928 | 248ms | 下载 67.4Mbps
+- name: ⚡node_6109 | 244ms | 下载 121.0Mbps
   type: hysteria2
   server: 2001:bc8:32d7:17b::17
   port: 22000
@@ -425,32 +443,50 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: ⚡node_5857 | 258ms | 下载 44.2Mbps
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
+- type: hysteria2
+  name: ⚡🇫🇷_FR_法国_IPV6 | 247ms | 下载 79.9Mbps
+  server: 2001:bc8:32d7:17b::10
   port: 22000
   password: dongtaiwang.com
+  tls: true
+  servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: FR_speednode_0008 | 260ms
-  port: 19362
-  server: 51.159.225.197
+- name: 🇱🇹LT_12.6MBs | 249ms | 下载 91.2Mbps
+  port: 443
+  server: 89.124.11.9
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: DK_speednode_0005 | 265ms
+- name: 🇷🇴RO_84.2MBs | 255ms | 下载 72.7Mbps
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_12.8MBs | 260ms
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: DK_speednode_0005 | 268ms
   port: 9002
   server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: 🇺🇸US_101.2MBs | 275ms | 下载 21.0Mbps
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
 - type: hysteria2
-  name: 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 267ms | 下载 26.8Mbps
+  name: 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 276ms | 下载 13.1Mbps
   server: uk-tube-01.stre4m.net
   port: 13337
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
@@ -458,20 +494,61 @@ proxies:
   servername: mother-earth.fyi
   sni: mother-earth.fyi
   skip-cert-verify: true
-- name: NL_speednode_0017 | 269ms | 下载 206.2Mbps
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  name: 🇷🇺 俄罗斯 RUS 2 | 281ms | 下载 5.2Mbps
+  network: grpc
+  port: 443
+  server: 201.51.12.98
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- name: 🇺🇸US_62.6MBsR002-2606… | 283ms | 下载 39.7Mbps
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: usgp1-cdn-route.couldflare-cdn.com
+  sni: usgp1-cdn-route.couldflare-cdn.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  x-toolall-mihomo: true
+- name: NL_speednode_0019 | 288ms | 下载 11.6Mbps
   port: 9002
-  server: 84.17.47.125
+  server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇷🇺RU_11.4MBs | 270ms
-  port: 1446
-  server: 46.29.166.134
+- name: 🇳🇱NL_72.7MBsP002-2606… | 290ms | 下载 53.1Mbps
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: LV_speednode_0020 | 294ms | 下载 5.6Mbps
+  port: 443
+  server: 185.219.159.15
   skip-cert-verify: true
   tls: true
   type: http
-- name: '🇬🇧 英国 GBR #3 | 272ms | 下载 11.1Mbps'
+  udp: true
+- name: NL_speednode_0015 | 297ms | 下载 132.3Mbps
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇬🇧 英国 GBR #2 | 308ms | 下载 35.7Mbps'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -479,15 +556,22 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 🇷🇴RO_33.1MBs | 284ms | 下载 20.8Mbps
-  port: 9002
-  server: 193.176.84.27
+- name: '🇬🇧 英国 GBR #3 | 311ms | 下载 14.2Mbps'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 🇺🇸US_32.2MBs | 312ms
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  type: socks5
+  username: u_rb1dba2
 - type: vless
-  name: 🇷🇺_俄罗斯 (11) | 286ms | 下载 54.2Mbps
+  name: 🇷🇺_俄罗斯 (11) | 312ms | 下载 54.2Mbps
   server: vps3.nemnogogo.com
   port: 443
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
@@ -497,69 +581,41 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇳🇱NL_42.5MBsR002-260618 | 298ms | 下载 5.9Mbps
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇳🇱NL_72.7MBsP002-2606… | 300ms | 下载 53.1Mbps
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: DK_speednode_0004 | 301ms
+- name: DK_speednode_0004 | 314ms
   port: 9002
   server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0015 | 305ms | 下载 132.3Mbps
+- name: NL_speednode_0027 | 316ms | 下载 37.6Mbps
   port: 9002
-  server: 84.17.47.148
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_72.5MBs | 314ms
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  sni: 52c40907.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
-- name: LV_speednode_0020 | 316ms | 下载 5.6Mbps
-  port: 443
-  server: 185.219.159.15
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '🇬🇧 英国 GBR #2 | 323ms | 下载 19.4Mbps'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: FR_speednode_0010 | 334ms | 下载 80.3Mbps
+- name: FR_speednode_0010 | 318ms | 下载 80.3Mbps
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇫🇷FR_33.5MBsP002-260618 | 335ms | 下载 4.7Mbps
+- name: NL_speednode_0018 | 318ms | 下载 12.6Mbps
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇷🇺RU_11.4MBs | 330ms
+  port: 1446
+  server: 46.29.166.134
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇫🇷FR_33.5MBsP002-260618 | 331ms | 下载 4.7Mbps
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
@@ -568,8 +624,49 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: 🇰🇷KR_11.7MBs | 362ms | 下载 8.2Mbps
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- name: 🇳🇱NL_13.8MBs | 368ms
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇳🇱NL_62.6MBs | 369ms | 下载 64.5Mbps
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: NL_speednode_0016 | 374ms | 下载 20.0Mbps
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0017 | 378ms | 下载 206.2Mbps
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_42.5MBsR002-260618 | 383ms | 下载 5.9Mbps
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 | 347ms
+  name: 🇺🇸_US_美国_IPV4 | 383ms
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -582,63 +679,24 @@ proxies:
   up: 20
   down: 20
   auth-str: dongtaiwang.com
-- name: NL_speednode_0018 | 348ms | 下载 12.6Mbps
-  port: 9002
-  server: 84.17.47.147
+- name: LV_speednode_0021 | 383ms
+  port: 443
+  server: 185.219.159.16
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL_62.6MBs | 350ms | 下载 64.5Mbps
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4 (2) | 409ms | 下载 12.5Mbps
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
   tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: NL_speednode_0016 | 352ms | 下载 20.0Mbps
-  port: 9002
-  server: 84.17.47.125
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0023 | 360ms | 下载 8.0Mbps
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0020 | 363ms | 下载 6.0Mbps
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱NL_13.8MBs | 371ms
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: NL_speednode_0027 | 374ms | 下载 37.6Mbps
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_12.8MBs | 379ms
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (5) | 443ms | 下载 16.9Mbps
+  name: 🇺🇸_US_美国_IPV4 (5) | 464ms | 下载 16.9Mbps
   server: 38.6.222.132
   port: 11008
   password: dongtaiwang.com
@@ -651,16 +709,7 @@ proxies:
   up: 11
   down: 55
   auth-str: dongtaiwang.com
-- type: anytls
-  name: 🇭🇰_HK_香港_IPV4 (2) | 636ms | 下载 12.5Mbps
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: ⚡node_6109 | 710ms | 下载 56.0Mbps
+- name: ⚡node_5857 | 656ms | 下载 207.3Mbps
   type: hysteria2
   server: 2001:bc8:32d7:17b::17
   port: 22000
@@ -670,68 +719,70 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇩🇪DE_41.5MBsR002-260618 | 801ms | 下载 5.1Mbps
-  port: 443
-  server: 172.64.68.89
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4 | 720ms | 下载 2.7Mbps
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-  sub_tag: R002-260618
+  alpn:
+  - h3
+  up: 11
+  down: 55
+  auth-str: dongtaiwang.com
+- name: DE_speednode_0004 | 791ms | 下载 91.4Mbps
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: 🇱🇹LT_12.6MBs | 850ms | 下载 91.2Mbps
-  port: 443
-  server: 89.124.11.9
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_43.2MBs | 850ms | 下载 51.0Mbps
+- name: 🇷🇴RO_33.1MBs | 867ms | 下载 20.8Mbps
   port: 9002
-  server: 138.199.35.219
+  server: 193.176.84.27
   skip-cert-verify: true
-  sni: 138.199.35.219
+  sni: www.bing.com
   tls: true
   type: http
-- name: 🇷🇴RO_84.2MBs | 868ms | 下载 72.7Mbps
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇹🇼 🇨🇳 台湾 TWN 2 | 955ms | 下载 15.6Mbps
-  server: theme.lovehk.xyz
+- name: US_speednode_0040 | 895ms | 下载 54.4Mbps
   port: 443
-  type: anytls
-  password: 5bf1456a-bcbd-4945-9adb-01a66c361d60
-  udp: true
-  sni: theme.lovehk.xyz
+  server: 38.247.141.135
   skip-cert-verify: true
-- name: 🇰🇷KR_11.7MBs | 1057ms
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: NL_speednode_0019 | 1230ms | 下载 11.6Mbps
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0008 | 958ms
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0020 | 1071ms | 下载 6.0Mbps
   port: 9002
-  server: 84.17.47.149
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_101.2MBs | 1297ms | 下载 21.0Mbps
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-- name: 🇩🇪DE_21.3MBsP002-2606… | 1492ms | 下载 3.4Mbps
+- name: 🇳🇱NL_72.5MBs | 未连通
+  password: e4b72b531a2d10900519
   port: 443
-  server: 172.64.68.89
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  tls: true
+  type: http
+  username: testuser1
+- name: NL_speednode_0023 | 未连通
+  port: 9002
+  server: 84.17.47.124
   skip-cert-verify: true
-  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: 🇸🇬[www.v2nodes.com] vless-SG-4... | 未连通
   network: ws
   port: 8080
@@ -744,13 +795,6 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: 🇩🇪DE_12.5MBs | 未连通
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sni: 172.64.68.89
-  tls: true
-  type: http
 - type: vless
   name: 🇺🇸_美国 (20) | 未连通
   server: kuruish.org
@@ -941,13 +985,6 @@ proxies:
   type: ss
   cipher: aes-256-cfb
   password: VcFuyXvND2yQWSFY
-- name: FR_speednode_0007 | 未连通
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - type: ss
   name: 🇩🇪_德国 (17) | 未连通
   server: 47.91.74.232
@@ -1021,14 +1058,6 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国 DEU 4 | 未连通
-  server: 135.126.21.106
-  port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de1-balance.rezproffx.ru
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1040,14 +1069,18 @@ proxy-groups:
 - name: ⚡ 高速节点
   type: url-test
   proxies:
-  - ⚡node_6094 | 243ms | 下载 114.2Mbps
-  - ⚡node_5928 | 248ms | 下载 67.4Mbps
-  - ⚡🇫🇷_FR_法国_IPV6 | 210ms | 下载 59.2Mbps
-  - ⚡node_6109 | 710ms | 下载 56.0Mbps
-  - ⚡🇭🇰HK_21.2MBs | 72ms | 下载 54.6Mbps
-  - ⚡node_5857 | 258ms | 下载 44.2Mbps
-  - ⚡🇭🇰 香港 HKG 3 | 96ms | 下载 44.1Mbps
-  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 35.7Mbps
+  - ⚡node_5857 | 656ms | 下载 207.3Mbps
+  - ⚡node_6109 | 244ms | 下载 121.0Mbps
+  - ⚡🇹🇼 台湾3@ripaojiedian | 84ms | 下载 104.2Mbps
+  - ⚡node_6094 | 199ms | 下载 85.3Mbps
+  - ⚡node_5928 | 222ms | 下载 83.6Mbps
+  - ⚡🇫🇷_FR_法国_IPV6 | 247ms | 下载 79.9Mbps
+  - ⚡🇹🇼_TW_台湾_IPV4 (2) | 87ms | 下载 71.7Mbps
+  - ⚡🇭🇰 香港 HKG | 75ms | 下载 69.6Mbps
+  - ⚡🇭🇰HK_21.2MBs | 92ms | 下载 68.8Mbps
+  - ⚡🇰🇷KR_14.1MBs | 117ms | 下载 61.3Mbps
+  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 53.5Mbps
+  - ⚡🇰🇷KR_13.8MBs | 126ms | 下载 52.4Mbps
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1055,100 +1088,104 @@ proxy-groups:
 - name: ✅ 可用节点
   type: select
   proxies:
-  - 🇭🇰 香港3@ripaojiedian | 67ms | 下载 7.6Mbps
-  - ⚡🇭🇰HK_21.2MBs | 72ms | 下载 54.6Mbps
-  - 🇭🇰_HK_香港_IPV4 | 77ms | 下载 19.1Mbps
-  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 35.7Mbps
-  - ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 24.7Mbps
-  - 🇹🇼_TW_台湾_IPV4 (2) | 85ms | 下载 33.7Mbps
-  - 🇹🇼 台湾3@ripaojiedian | 89ms | 下载 7.9Mbps
-  - ⚡🇭🇰 香港 HKG 3 | 96ms | 下载 44.1Mbps
-  - 🇭🇰 香港 HKG | 97ms | 下载 25.0Mbps
-  - 🇰🇷KR-183.106.215.208-0… | 113ms | 下载 3.6Mbps
-  - 🇰🇷KR_13.8MBs | 127ms | 下载 25.4Mbps
-  - 🇰🇷KR_14.1MBs | 135ms | 下载 18.6Mbps
-  - IE_speednode_0010 | 185ms | 下载 3.1Mbps
-  - IE_speednode_0013 | 187ms | 下载 120.7Mbps
-  - 🇫🇷FR_42.4MBsR002-260618 | 188ms
-  - IE_speednode_0009 | 191ms | 下载 37.6Mbps
-  - 🇮🇪IE_22.4MBsP002-260618 | 194ms | 下载 3.8Mbps
-  - 🇺🇸US_62.6MBsR002-260618 | 198ms
-  - 🇩🇪DE_31.8MBs | 201ms | 下载 136.6Mbps
-  - 🇩🇪DE_12.0MBs | 202ms | 下载 4.5Mbps
-  - 🇩🇪DE_11.3MBs | 205ms
-  - US_speednode_0027 | 207ms | 下载 8.4Mbps
-  - 🇩🇪DE_13.4MBs | 208ms
-  - 🇩🇪DE_31.5MBs | 209ms | 下载 4.7Mbps
-  - ⚡🇫🇷_FR_法国_IPV6 | 210ms | 下载 59.2Mbps
-  - FR_speednode_0011 | 211ms
-  - 🇩🇪DE_42.5MBs | 211ms
-  - 🇺🇸US_11007KBs | 213ms
+  - 🇭🇰 香港 HKG 3 | 68ms | 下载 49.2Mbps
+  - 🇭🇰 香港3@ripaojiedian | 69ms | 下载 33.6Mbps
+  - ⚡🇭🇰 香港 HKG | 75ms | 下载 69.6Mbps
+  - 🇭🇰_HK_香港_IPV4 | 79ms | 下载 38.3Mbps
+  - ⚡🇹🇼 台湾3@ripaojiedian | 84ms | 下载 104.2Mbps
+  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 53.5Mbps
+  - ⚡🇹🇼_TW_台湾_IPV4 (2) | 87ms | 下载 71.7Mbps
+  - ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 91ms | 下载 41.2Mbps
+  - ⚡🇭🇰HK_21.2MBs | 92ms | 下载 68.8Mbps
+  - 🇰🇷KR-183.106.215.208-0… | 114ms | 下载 3.0Mbps
+  - ⚡🇰🇷KR_14.1MBs | 117ms | 下载 61.3Mbps
+  - ⚡🇰🇷KR_13.8MBs | 126ms | 下载 52.4Mbps
+  - 🇹🇼_TW_台湾_IPV4 | 138ms | 下载 3.8Mbps
+  - 🇹🇼 🇨🇳 台湾 TWN 2 | 169ms | 下载 15.6Mbps
+  - 🇮🇪IE_22.4MBsP002-260618 | 185ms | 下载 3.8Mbps
+  - IE_speednode_0010 | 186ms | 下载 3.1Mbps
+  - IE_speednode_0013 | 190ms | 下载 120.7Mbps
+  - 🇮🇪IE_21.2MBs | 192ms | 下载 8.0Mbps
+  - 🇫🇷FR_42.4MBsR002-260618 | 195ms
+  - 🇫🇷FR_21.6MBsR002-2606… | 196ms | 下载 46.7Mbps
+  - ⚡node_6094 | 199ms | 下载 85.3Mbps
+  - 🇩🇪DE_31.8MBs | 203ms | 下载 136.6Mbps
+  - FR_speednode_0011 | 207ms
+  - 🇫🇷FR_21009KBs | 212ms
   - 🇳🇱NL_101.6MBsR002-260618 | 214ms
-  - 🇩🇪DE_11.2MBsR002-260618 | 214ms | 下载 2.9Mbps
-  - 🇩🇪DE_21.1MBsP002-260618 | 214ms | 下载 7.7Mbps
-  - 🇺🇸US_11.2MBs | 215ms
-  - 🇩🇪DE_11.1MBs | 216ms | 下载 2.7Mbps
-  - 🇩🇪DE_103.3MBs | 217ms
-  - DE_speednode_0004 | 217ms | 下载 91.4Mbps
-  - 🇩🇪DE_22.3MBs | 218ms | 下载 6.1Mbps
-  - 🇩🇪DE_31.7MBs | 219ms
-  - 🇩🇪DE_83.0MBsP002-260618 | 222ms | 下载 4.4Mbps
-  - 🇩🇪DE_21.3MBs | 223ms | 下载 8.2Mbps
-  - 🇩🇪DE_72.1MBs | 223ms
-  - 🇫🇷FR_21009KBs | 227ms
-  - 🇩🇪DE_102.2MBs | 229ms | 下载 63.8Mbps
-  - 🇫🇷FR_51.5MBs | 229ms | 下载 34.5Mbps
-  - 🇺🇸US_32.2MBs | 230ms
-  - 🇫🇷FR_32.2MBs | 231ms
-  - 🇮🇪IE_21.2MBs | 232ms | 下载 8.0Mbps
-  - LV_speednode_0021 | 233ms
-  - 🇫🇷FR_21.6MBsR002-2606… | 237ms | 下载 46.7Mbps
-  - ⚡node_6094 | 243ms | 下载 114.2Mbps
-  - 🇩🇪DE_63.3MBsR002-260618 | 245ms
-  - 🇩🇪DE_82.6MBsR002-260618 | 246ms | 下载 6.4Mbps
-  - US_speednode_0040 | 247ms | 下载 54.4Mbps
-  - ⚡node_5928 | 248ms | 下载 67.4Mbps
-  - ⚡node_5857 | 258ms | 下载 44.2Mbps
-  - FR_speednode_0008 | 260ms
-  - DK_speednode_0005 | 265ms
-  - 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 267ms | 下载 26.8Mbps
-  - NL_speednode_0017 | 269ms | 下载 206.2Mbps
-  - 🇷🇺RU_11.4MBs | 270ms
-  - '🇬🇧 英国 GBR #3 | 272ms | 下载 11.1Mbps'
-  - 🇷🇴RO_33.1MBs | 284ms | 下载 20.8Mbps
-  - 🇷🇺_俄罗斯 (11) | 286ms | 下载 54.2Mbps
-  - 🇳🇱NL_42.5MBsR002-260618 | 298ms | 下载 5.9Mbps
-  - 🇳🇱NL_72.7MBsP002-2606… | 300ms | 下载 53.1Mbps
-  - DK_speednode_0004 | 301ms
-  - NL_speednode_0015 | 305ms | 下载 132.3Mbps
-  - 🇳🇱NL_72.5MBs | 314ms
-  - LV_speednode_0020 | 316ms | 下载 5.6Mbps
-  - '🇬🇧 英国 GBR #2 | 323ms | 下载 19.4Mbps'
-  - FR_speednode_0010 | 334ms | 下载 80.3Mbps
-  - 🇫🇷FR_33.5MBsP002-260618 | 335ms | 下载 4.7Mbps
-  - 🇺🇸_US_美国_IPV4 | 347ms
-  - NL_speednode_0018 | 348ms | 下载 12.6Mbps
-  - 🇳🇱NL_62.6MBs | 350ms | 下载 64.5Mbps
-  - NL_speednode_0016 | 352ms | 下载 20.0Mbps
-  - NL_speednode_0023 | 360ms | 下载 8.0Mbps
-  - NL_speednode_0020 | 363ms | 下载 6.0Mbps
-  - 🇳🇱NL_13.8MBs | 371ms
-  - NL_speednode_0027 | 374ms | 下载 37.6Mbps
-  - 🇩🇪DE_12.8MBs | 379ms
-  - 🇺🇸_US_美国_IPV4 (5) | 443ms | 下载 16.9Mbps
-  - 🇭🇰_HK_香港_IPV4 (2) | 636ms | 下载 12.5Mbps
-  - ⚡node_6109 | 710ms | 下载 56.0Mbps
-  - 🇩🇪DE_41.5MBsR002-260618 | 801ms | 下载 5.1Mbps
-  - 🇱🇹LT_12.6MBs | 850ms | 下载 91.2Mbps
-  - 🇺🇸US_43.2MBs | 850ms | 下载 51.0Mbps
-  - 🇷🇴RO_84.2MBs | 868ms | 下载 72.7Mbps
-  - 🇹🇼 🇨🇳 台湾 TWN 2 | 955ms | 下载 15.6Mbps
-  - 🇰🇷KR_11.7MBs | 1057ms
-  - NL_speednode_0019 | 1230ms | 下载 11.6Mbps
-  - 🇺🇸US_101.2MBs | 1297ms | 下载 21.0Mbps
-  - 🇩🇪DE_21.3MBsP002-2606… | 1492ms | 下载 3.4Mbps
+  - 🇩🇪DE_11.1MBs | 214ms | 下载 8.0Mbps
+  - 🇩🇪DE_12.0MBs | 215ms | 下载 4.5Mbps
+  - 🇩🇪DE_103.3MBs | 215ms | 下载 7.6Mbps
+  - 🇩🇪DE_72.1MBs | 218ms
+  - 🇫🇷FR_32.2MBs | 218ms
+  - 🇩🇪DE_21.3MBsP002-260618 | 219ms | 下载 3.4Mbps
+  - 🇩🇪DE_102.2MBs | 219ms | 下载 63.8Mbps
+  - 🇩🇪DE_21.1MBsP002-260618 | 219ms | 下载 7.7Mbps
+  - 🇩🇪DE_11.3MBs | 219ms
+  - 🇩🇪DE_13.4MBs | 220ms
+  - 🇩🇪DE_11.2MBsR002-260618 | 220ms | 下载 2.9Mbps
+  - 🇩🇪DE_42.5MBs | 221ms
+  - 🇩🇪DE_41.5MBsR002-260618 | 222ms | 下载 7.7Mbps
+  - 🇺🇸US_43.2MBs | 222ms | 下载 51.0Mbps
+  - ⚡node_5928 | 222ms | 下载 83.6Mbps
+  - 🇺🇸US_11.2MBs | 223ms
+  - 🇺🇸US_11007KBs | 224ms
+  - FR_speednode_0007 | 224ms | 下载 29.0Mbps
+  - 🇩🇪DE_31.7MBs | 224ms
+  - US_speednode_0027 | 226ms | 下载 8.4Mbps
+  - 🇫🇷FR_51.5MBs | 228ms | 下载 34.5Mbps
+  - 🇩🇪DE_22.3MBs | 229ms | 下载 6.1Mbps
+  - 🇩🇪DE_12.5MBs | 229ms | 下载 17.7Mbps
+  - 🇩🇪DE_31.5MBs | 230ms | 下载 4.7Mbps
+  - 🇩🇪DE_63.3MBsR002-260618 | 230ms
+  - 🇩🇪DE_83.0MBsP002-260618 | 230ms
+  - 🇩🇪DE_21.3MBs | 230ms | 下载 9.2Mbps
+  - IE_speednode_0009 | 236ms | 下载 37.6Mbps
+  - 🇩🇪DE_82.6MBsR002-260618 | 239ms | 下载 6.4Mbps
+  - ⚡node_6109 | 244ms | 下载 121.0Mbps
+  - ⚡🇫🇷_FR_法国_IPV6 | 247ms | 下载 79.9Mbps
+  - 🇱🇹LT_12.6MBs | 249ms | 下载 91.2Mbps
+  - 🇷🇴RO_84.2MBs | 255ms | 下载 72.7Mbps
+  - 🇩🇪DE_12.8MBs | 260ms
+  - DK_speednode_0005 | 268ms
+  - 🇺🇸US_101.2MBs | 275ms | 下载 21.0Mbps
+  - 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 276ms | 下载 13.1Mbps
+  - 🇷🇺 俄罗斯 RUS 2 | 281ms | 下载 5.2Mbps
+  - 🇺🇸US_62.6MBsR002-2606… | 283ms | 下载 39.7Mbps
+  - NL_speednode_0019 | 288ms | 下载 11.6Mbps
+  - 🇳🇱NL_72.7MBsP002-2606… | 290ms | 下载 53.1Mbps
+  - LV_speednode_0020 | 294ms | 下载 5.6Mbps
+  - NL_speednode_0015 | 297ms | 下载 132.3Mbps
+  - '🇬🇧 英国 GBR #2 | 308ms | 下载 35.7Mbps'
+  - '🇬🇧 英国 GBR #3 | 311ms | 下载 14.2Mbps'
+  - 🇺🇸US_32.2MBs | 312ms
+  - 🇷🇺_俄罗斯 (11) | 312ms | 下载 54.2Mbps
+  - DK_speednode_0004 | 314ms
+  - NL_speednode_0027 | 316ms | 下载 37.6Mbps
+  - FR_speednode_0010 | 318ms | 下载 80.3Mbps
+  - NL_speednode_0018 | 318ms | 下载 12.6Mbps
+  - 🇷🇺RU_11.4MBs | 330ms
+  - 🇫🇷FR_33.5MBsP002-260618 | 331ms | 下载 4.7Mbps
+  - 🇰🇷KR_11.7MBs | 362ms | 下载 8.2Mbps
+  - 🇳🇱NL_13.8MBs | 368ms
+  - 🇳🇱NL_62.6MBs | 369ms | 下载 64.5Mbps
+  - NL_speednode_0016 | 374ms | 下载 20.0Mbps
+  - NL_speednode_0017 | 378ms | 下载 206.2Mbps
+  - 🇳🇱NL_42.5MBsR002-260618 | 383ms | 下载 5.9Mbps
+  - 🇺🇸_US_美国_IPV4 | 383ms
+  - LV_speednode_0021 | 383ms
+  - 🇭🇰_HK_香港_IPV4 (2) | 409ms | 下载 12.5Mbps
+  - 🇺🇸_US_美国_IPV4 (5) | 464ms | 下载 16.9Mbps
+  - ⚡node_5857 | 656ms | 下载 207.3Mbps
+  - 🇫🇷_FR_法国_IPV4 | 720ms | 下载 2.7Mbps
+  - DE_speednode_0004 | 791ms | 下载 91.4Mbps
+  - 🇷🇴RO_33.1MBs | 867ms | 下载 20.8Mbps
+  - US_speednode_0040 | 895ms | 下载 54.4Mbps
+  - FR_speednode_0008 | 958ms
+  - NL_speednode_0020 | 1071ms | 下载 6.0Mbps
+  - 🇳🇱NL_72.5MBs | 未连通
+  - NL_speednode_0023 | 未连通
   - 🇸🇬[www.v2nodes.com] vless-SG-4... | 未连通
-  - 🇩🇪DE_12.5MBs | 未连通
   - 🇺🇸_美国 (20) | 未连通
   - 🇯🇵JP-149.22.87.240-0201 32.804MB | 未连通
   - 🇸🇬SG-149.88.106.74-0164 37.32MB | 未连通
@@ -1179,7 +1216,6 @@ proxy-groups:
   - 🇬🇧GB-82.38.31.206-0080 0.0MB | 未连通
   - 🇩🇪DE_42.4MBs | 未连通
   - 🇪🇸ES-5.188.181.201-0216 3.305MB | 未连通
-  - FR_speednode_0007 | 未连通
   - 🇩🇪_德国 (17) | 未连通
   - 🇬🇧GB-141.98.101.179-5297 0.543MB | 未连通
   - 🇺🇸US-15.204.247.244-2786 0.494MB | 未连通
@@ -1191,104 +1227,107 @@ proxy-groups:
   - IT-202.50.253.45-0171 43.481MB | 未连通
   - 🇬🇧GB-82.38.31.205-0159 76.756MB | 未连通
   - '🇬🇧 英国 GBR #1 | 未连通'
-  - 🇩🇪 德国 DEU 4 | 未连通
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇭🇰 香港3@ripaojiedian | 67ms | 下载 7.6Mbps
-  - ⚡🇭🇰HK_21.2MBs | 72ms | 下载 54.6Mbps
-  - 🇭🇰_HK_香港_IPV4 | 77ms | 下载 19.1Mbps
-  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 35.7Mbps
-  - ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 24.7Mbps
-  - 🇹🇼_TW_台湾_IPV4 (2) | 85ms | 下载 33.7Mbps
-  - 🇹🇼 台湾3@ripaojiedian | 89ms | 下载 7.9Mbps
-  - ⚡🇭🇰 香港 HKG 3 | 96ms | 下载 44.1Mbps
-  - 🇭🇰 香港 HKG | 97ms | 下载 25.0Mbps
-  - 🇰🇷KR-183.106.215.208-0… | 113ms | 下载 3.6Mbps
-  - 🇰🇷KR_13.8MBs | 127ms | 下载 25.4Mbps
-  - 🇰🇷KR_14.1MBs | 135ms | 下载 18.6Mbps
-  - IE_speednode_0010 | 185ms | 下载 3.1Mbps
-  - IE_speednode_0013 | 187ms | 下载 120.7Mbps
-  - 🇫🇷FR_42.4MBsR002-260618 | 188ms
-  - IE_speednode_0009 | 191ms | 下载 37.6Mbps
-  - 🇮🇪IE_22.4MBsP002-260618 | 194ms | 下载 3.8Mbps
-  - 🇺🇸US_62.6MBsR002-260618 | 198ms
-  - 🇩🇪DE_31.8MBs | 201ms | 下载 136.6Mbps
-  - 🇩🇪DE_12.0MBs | 202ms | 下载 4.5Mbps
-  - 🇩🇪DE_11.3MBs | 205ms
-  - US_speednode_0027 | 207ms | 下载 8.4Mbps
-  - 🇩🇪DE_13.4MBs | 208ms
-  - 🇩🇪DE_31.5MBs | 209ms | 下载 4.7Mbps
-  - ⚡🇫🇷_FR_法国_IPV6 | 210ms | 下载 59.2Mbps
-  - FR_speednode_0011 | 211ms
-  - 🇩🇪DE_42.5MBs | 211ms
-  - 🇺🇸US_11007KBs | 213ms
+  - 🇭🇰 香港 HKG 3 | 68ms | 下载 49.2Mbps
+  - 🇭🇰 香港3@ripaojiedian | 69ms | 下载 33.6Mbps
+  - ⚡🇭🇰 香港 HKG | 75ms | 下载 69.6Mbps
+  - 🇭🇰_HK_香港_IPV4 | 79ms | 下载 38.3Mbps
+  - ⚡🇹🇼 台湾3@ripaojiedian | 84ms | 下载 104.2Mbps
+  - ⚡🇹🇼 🇨🇳 台湾 TWN | 85ms | 下载 53.5Mbps
+  - ⚡🇹🇼_TW_台湾_IPV4 (2) | 87ms | 下载 71.7Mbps
+  - ProxyPool 🇹🇼 🇨🇳 台湾 TWN | 91ms | 下载 41.2Mbps
+  - ⚡🇭🇰HK_21.2MBs | 92ms | 下载 68.8Mbps
+  - 🇰🇷KR-183.106.215.208-0… | 114ms | 下载 3.0Mbps
+  - ⚡🇰🇷KR_14.1MBs | 117ms | 下载 61.3Mbps
+  - ⚡🇰🇷KR_13.8MBs | 126ms | 下载 52.4Mbps
+  - 🇹🇼_TW_台湾_IPV4 | 138ms | 下载 3.8Mbps
+  - 🇹🇼 🇨🇳 台湾 TWN 2 | 169ms | 下载 15.6Mbps
+  - 🇮🇪IE_22.4MBsP002-260618 | 185ms | 下载 3.8Mbps
+  - IE_speednode_0010 | 186ms | 下载 3.1Mbps
+  - IE_speednode_0013 | 190ms | 下载 120.7Mbps
+  - 🇮🇪IE_21.2MBs | 192ms | 下载 8.0Mbps
+  - 🇫🇷FR_42.4MBsR002-260618 | 195ms
+  - 🇫🇷FR_21.6MBsR002-2606… | 196ms | 下载 46.7Mbps
+  - ⚡node_6094 | 199ms | 下载 85.3Mbps
+  - 🇩🇪DE_31.8MBs | 203ms | 下载 136.6Mbps
+  - FR_speednode_0011 | 207ms
+  - 🇫🇷FR_21009KBs | 212ms
   - 🇳🇱NL_101.6MBsR002-260618 | 214ms
-  - 🇩🇪DE_11.2MBsR002-260618 | 214ms | 下载 2.9Mbps
-  - 🇩🇪DE_21.1MBsP002-260618 | 214ms | 下载 7.7Mbps
-  - 🇺🇸US_11.2MBs | 215ms
-  - 🇩🇪DE_11.1MBs | 216ms | 下载 2.7Mbps
-  - 🇩🇪DE_103.3MBs | 217ms
-  - DE_speednode_0004 | 217ms | 下载 91.4Mbps
-  - 🇩🇪DE_22.3MBs | 218ms | 下载 6.1Mbps
-  - 🇩🇪DE_31.7MBs | 219ms
-  - 🇩🇪DE_83.0MBsP002-260618 | 222ms | 下载 4.4Mbps
-  - 🇩🇪DE_21.3MBs | 223ms | 下载 8.2Mbps
-  - 🇩🇪DE_72.1MBs | 223ms
-  - 🇫🇷FR_21009KBs | 227ms
-  - 🇩🇪DE_102.2MBs | 229ms | 下载 63.8Mbps
-  - 🇫🇷FR_51.5MBs | 229ms | 下载 34.5Mbps
-  - 🇺🇸US_32.2MBs | 230ms
-  - 🇫🇷FR_32.2MBs | 231ms
-  - 🇮🇪IE_21.2MBs | 232ms | 下载 8.0Mbps
-  - LV_speednode_0021 | 233ms
-  - 🇫🇷FR_21.6MBsR002-2606… | 237ms | 下载 46.7Mbps
-  - ⚡node_6094 | 243ms | 下载 114.2Mbps
-  - 🇩🇪DE_63.3MBsR002-260618 | 245ms
-  - 🇩🇪DE_82.6MBsR002-260618 | 246ms | 下载 6.4Mbps
-  - US_speednode_0040 | 247ms | 下载 54.4Mbps
-  - ⚡node_5928 | 248ms | 下载 67.4Mbps
-  - ⚡node_5857 | 258ms | 下载 44.2Mbps
-  - FR_speednode_0008 | 260ms
-  - DK_speednode_0005 | 265ms
-  - 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 267ms | 下载 26.8Mbps
-  - NL_speednode_0017 | 269ms | 下载 206.2Mbps
-  - 🇷🇺RU_11.4MBs | 270ms
-  - '🇬🇧 英国 GBR #3 | 272ms | 下载 11.1Mbps'
-  - 🇷🇴RO_33.1MBs | 284ms | 下载 20.8Mbps
-  - 🇷🇺_俄罗斯 (11) | 286ms | 下载 54.2Mbps
-  - 🇳🇱NL_42.5MBsR002-260618 | 298ms | 下载 5.9Mbps
-  - 🇳🇱NL_72.7MBsP002-2606… | 300ms | 下载 53.1Mbps
-  - DK_speednode_0004 | 301ms
-  - NL_speednode_0015 | 305ms | 下载 132.3Mbps
-  - 🇳🇱NL_72.5MBs | 314ms
-  - LV_speednode_0020 | 316ms | 下载 5.6Mbps
-  - '🇬🇧 英国 GBR #2 | 323ms | 下载 19.4Mbps'
-  - FR_speednode_0010 | 334ms | 下载 80.3Mbps
-  - 🇫🇷FR_33.5MBsP002-260618 | 335ms | 下载 4.7Mbps
-  - 🇺🇸_US_美国_IPV4 | 347ms
-  - NL_speednode_0018 | 348ms | 下载 12.6Mbps
-  - 🇳🇱NL_62.6MBs | 350ms | 下载 64.5Mbps
-  - NL_speednode_0016 | 352ms | 下载 20.0Mbps
-  - NL_speednode_0023 | 360ms | 下载 8.0Mbps
-  - NL_speednode_0020 | 363ms | 下载 6.0Mbps
-  - 🇳🇱NL_13.8MBs | 371ms
-  - NL_speednode_0027 | 374ms | 下载 37.6Mbps
-  - 🇩🇪DE_12.8MBs | 379ms
-  - 🇺🇸_US_美国_IPV4 (5) | 443ms | 下载 16.9Mbps
-  - 🇭🇰_HK_香港_IPV4 (2) | 636ms | 下载 12.5Mbps
-  - ⚡node_6109 | 710ms | 下载 56.0Mbps
-  - 🇩🇪DE_41.5MBsR002-260618 | 801ms | 下载 5.1Mbps
-  - 🇱🇹LT_12.6MBs | 850ms | 下载 91.2Mbps
-  - 🇺🇸US_43.2MBs | 850ms | 下载 51.0Mbps
-  - 🇷🇴RO_84.2MBs | 868ms | 下载 72.7Mbps
-  - 🇹🇼 🇨🇳 台湾 TWN 2 | 955ms | 下载 15.6Mbps
-  - 🇰🇷KR_11.7MBs | 1057ms
-  - NL_speednode_0019 | 1230ms | 下载 11.6Mbps
-  - 🇺🇸US_101.2MBs | 1297ms | 下载 21.0Mbps
-  - 🇩🇪DE_21.3MBsP002-2606… | 1492ms | 下载 3.4Mbps
+  - 🇩🇪DE_11.1MBs | 214ms | 下载 8.0Mbps
+  - 🇩🇪DE_12.0MBs | 215ms | 下载 4.5Mbps
+  - 🇩🇪DE_103.3MBs | 215ms | 下载 7.6Mbps
+  - 🇩🇪DE_72.1MBs | 218ms
+  - 🇫🇷FR_32.2MBs | 218ms
+  - 🇩🇪DE_21.3MBsP002-260618 | 219ms | 下载 3.4Mbps
+  - 🇩🇪DE_102.2MBs | 219ms | 下载 63.8Mbps
+  - 🇩🇪DE_21.1MBsP002-260618 | 219ms | 下载 7.7Mbps
+  - 🇩🇪DE_11.3MBs | 219ms
+  - 🇩🇪DE_13.4MBs | 220ms
+  - 🇩🇪DE_11.2MBsR002-260618 | 220ms | 下载 2.9Mbps
+  - 🇩🇪DE_42.5MBs | 221ms
+  - 🇩🇪DE_41.5MBsR002-260618 | 222ms | 下载 7.7Mbps
+  - 🇺🇸US_43.2MBs | 222ms | 下载 51.0Mbps
+  - ⚡node_5928 | 222ms | 下载 83.6Mbps
+  - 🇺🇸US_11.2MBs | 223ms
+  - 🇺🇸US_11007KBs | 224ms
+  - FR_speednode_0007 | 224ms | 下载 29.0Mbps
+  - 🇩🇪DE_31.7MBs | 224ms
+  - US_speednode_0027 | 226ms | 下载 8.4Mbps
+  - 🇫🇷FR_51.5MBs | 228ms | 下载 34.5Mbps
+  - 🇩🇪DE_22.3MBs | 229ms | 下载 6.1Mbps
+  - 🇩🇪DE_12.5MBs | 229ms | 下载 17.7Mbps
+  - 🇩🇪DE_31.5MBs | 230ms | 下载 4.7Mbps
+  - 🇩🇪DE_63.3MBsR002-260618 | 230ms
+  - 🇩🇪DE_83.0MBsP002-260618 | 230ms
+  - 🇩🇪DE_21.3MBs | 230ms | 下载 9.2Mbps
+  - IE_speednode_0009 | 236ms | 下载 37.6Mbps
+  - 🇩🇪DE_82.6MBsR002-260618 | 239ms | 下载 6.4Mbps
+  - ⚡node_6109 | 244ms | 下载 121.0Mbps
+  - ⚡🇫🇷_FR_法国_IPV6 | 247ms | 下载 79.9Mbps
+  - 🇱🇹LT_12.6MBs | 249ms | 下载 91.2Mbps
+  - 🇷🇴RO_84.2MBs | 255ms | 下载 72.7Mbps
+  - 🇩🇪DE_12.8MBs | 260ms
+  - DK_speednode_0005 | 268ms
+  - 🇺🇸US_101.2MBs | 275ms | 下载 21.0Mbps
+  - 🇦🇪_AE_阿拉伯联合酋长国-🇩🇪_DE_… | 276ms | 下载 13.1Mbps
+  - 🇷🇺 俄罗斯 RUS 2 | 281ms | 下载 5.2Mbps
+  - 🇺🇸US_62.6MBsR002-2606… | 283ms | 下载 39.7Mbps
+  - NL_speednode_0019 | 288ms | 下载 11.6Mbps
+  - 🇳🇱NL_72.7MBsP002-2606… | 290ms | 下载 53.1Mbps
+  - LV_speednode_0020 | 294ms | 下载 5.6Mbps
+  - NL_speednode_0015 | 297ms | 下载 132.3Mbps
+  - '🇬🇧 英国 GBR #2 | 308ms | 下载 35.7Mbps'
+  - '🇬🇧 英国 GBR #3 | 311ms | 下载 14.2Mbps'
+  - 🇺🇸US_32.2MBs | 312ms
+  - 🇷🇺_俄罗斯 (11) | 312ms | 下载 54.2Mbps
+  - DK_speednode_0004 | 314ms
+  - NL_speednode_0027 | 316ms | 下载 37.6Mbps
+  - FR_speednode_0010 | 318ms | 下载 80.3Mbps
+  - NL_speednode_0018 | 318ms | 下载 12.6Mbps
+  - 🇷🇺RU_11.4MBs | 330ms
+  - 🇫🇷FR_33.5MBsP002-260618 | 331ms | 下载 4.7Mbps
+  - 🇰🇷KR_11.7MBs | 362ms | 下载 8.2Mbps
+  - 🇳🇱NL_13.8MBs | 368ms
+  - 🇳🇱NL_62.6MBs | 369ms | 下载 64.5Mbps
+  - NL_speednode_0016 | 374ms | 下载 20.0Mbps
+  - NL_speednode_0017 | 378ms | 下载 206.2Mbps
+  - 🇳🇱NL_42.5MBsR002-260618 | 383ms | 下载 5.9Mbps
+  - 🇺🇸_US_美国_IPV4 | 383ms
+  - LV_speednode_0021 | 383ms
+  - 🇭🇰_HK_香港_IPV4 (2) | 409ms | 下载 12.5Mbps
+  - 🇺🇸_US_美国_IPV4 (5) | 464ms | 下载 16.9Mbps
+  - ⚡node_5857 | 656ms | 下载 207.3Mbps
+  - 🇫🇷_FR_法国_IPV4 | 720ms | 下载 2.7Mbps
+  - DE_speednode_0004 | 791ms | 下载 91.4Mbps
+  - 🇷🇴RO_33.1MBs | 867ms | 下载 20.8Mbps
+  - US_speednode_0040 | 895ms | 下载 54.4Mbps
+  - FR_speednode_0008 | 958ms
+  - NL_speednode_0020 | 1071ms | 下载 6.0Mbps
+  - 🇳🇱NL_72.5MBs | 未连通
+  - NL_speednode_0023 | 未连通
   - 🇸🇬[www.v2nodes.com] vless-SG-4... | 未连通
-  - 🇩🇪DE_12.5MBs | 未连通
   - 🇺🇸_美国 (20) | 未连通
   - 🇯🇵JP-149.22.87.240-0201 32.804MB | 未连通
   - 🇸🇬SG-149.88.106.74-0164 37.32MB | 未连通
@@ -1319,7 +1358,6 @@ proxy-groups:
   - 🇬🇧GB-82.38.31.206-0080 0.0MB | 未连通
   - 🇩🇪DE_42.4MBs | 未连通
   - 🇪🇸ES-5.188.181.201-0216 3.305MB | 未连通
-  - FR_speednode_0007 | 未连通
   - 🇩🇪_德国 (17) | 未连通
   - 🇬🇧GB-141.98.101.179-5297 0.543MB | 未连通
   - 🇺🇸US-15.204.247.244-2786 0.494MB | 未连通
@@ -1331,7 +1369,6 @@ proxy-groups:
   - IT-202.50.253.45-0171 43.481MB | 未连通
   - 🇬🇧GB-82.38.31.205-0159 76.756MB | 未连通
   - '🇬🇧 英国 GBR #1 | 未连通'
-  - 🇩🇪 德国 DEU 4 | 未连通
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
