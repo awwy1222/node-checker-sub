@@ -1,8 +1,8 @@
 # ============================================================
 #  本地实测节点订阅  (node-checker 自动生成,请勿手动修改)
 # ------------------------------------------------------------
-#  实测通过: 65 个   其中高速档: 12 个
-#  实测日期: 2026-12-11 07:10
+#  实测通过: 65 个   其中高速档: 0 个
+#  实测日期: 2026-12-11 20:08
 #
 #  节点名 = 地区@本机实测速率(不是上游标注的):
 #    香港@12.3MB/s     本机实测下载 98.4 Mbps(÷8 = 12.3 MB/s)
@@ -41,37 +41,19 @@ geox-url:
   asn: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb
 geo-auto-update: false
 proxies:
-- type: anytls
-  name: 香港@27.6MB/s
-  server: ibsdsf.df6h451rh.xin
+- client-fingerprint: chrome
+  name: 台湾@1.2MB/s
+  password: 0324fbc29561
   port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 台湾@19.7MB/s
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 香港@4.7MB/s
-  password: 0324fbc29561
+- name: 台湾@19.7MB/s
+  password: 2902c46c8493
   port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 台湾@23.2MB/s
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
@@ -85,16 +67,7 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- client-fingerprint: chrome
-  name: 台湾@12.2MB/s
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 台湾@9.9MB/s
+- name: 台湾@未测速
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
@@ -104,37 +77,53 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 泰国@28.2MB/s
-  server: 103.14.164.202
-  port: 42000
-  type: socks5
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  skip-cert-verify: false
-- name: 泰国@41.3MB/s
+- type: anytls
+  name: 香港@0.6MB/s
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 台湾@未测速#2
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 泰国@未测速
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.30
   skip-cert-verify: true
   type: socks5
   username: route164JIa2CBPxfy
-- name: 印尼@14.9MB/s
-  server: 202.155.99.212
-  port: 62000
+- name: 韩国@2.1MB/s
+  port: 1080
+  server: 183.106.215.208
   type: socks5
-  username: gebHTLF6
-  password: APJ7RmY9
+- name: 泰国@未测速#2
+  server: 103.14.164.202
+  port: 42000
+  type: socks5
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
   skip-cert-verify: false
-- type: ss
-  name: 英国@22.9MB/s
-  server: 2a0e:4007:7:82::1000
-  port: 27310
-  password: vYLMa9Au7wjadvHd7xeB6A==
-  cipher: 2022-blake3-aes-128-gcm
+- name: 法国@未测速
+  port: 443
+  server: 103.82.101.43
+  skip-cert-verify: true
+  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 法国@1.2MB/s
+  x-toolall-mihomo: true
+- name: 法国@未测速#2
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
@@ -143,65 +132,13 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 德国@15.6MB/s
+- name: 德国@0.7MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 法国@15.4MB/s
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国@27.4MB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 德国@14.3MB/s
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: node_6588@5.8MB/s
-  type: hysteria
-  server: 62.210.70.191
-  port: 24667
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn: &id005
-  - h3
-  protocol: udp
-  up: 11
-  down: 55
-- name: 拉脱维亚@25.1MB/s
-  port: 443
-  server: 185.219.159.15
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 荷兰@未测速
-  server: 5.255.113.177
-  port: 1080
-  type: socks5
-  skip-cert-verify: false
-- name: 美国@24.6MB/s
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-- name: 法国@30.1MB/s
+- name: 法国@未测速#3
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
@@ -213,14 +150,61 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- name: 美国@未测速
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+- name: 美国@未测速#2
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 德国@未测速
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: 法国@3.2MB/s
   port: 443
   server: 141.94.16.4
   skip-cert-verify: true
   tls: true
   type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国@未测速#2
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.36.234.143
+  type: ss
+  udp: true
+- name: 美国@未测速#3
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 印尼@未测速
+  server: 202.155.99.212
+  port: 62000
+  type: socks5
+  username: gebHTLF6
+  password: APJ7RmY9
+  skip-cert-verify: false
+- name: 美国@未测速#4
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
 - type: hysteria
-  name: 美国@2.5MB/s
+  name: 美国@未测速#5
   server: 137.175.82.41
   port: 20022
   password: dongtaiwang.com
@@ -228,41 +212,29 @@ proxies:
   servername: bing.com
   sni: bing.com
   skip-cert-verify: true
-  alpn: &id007
+  alpn: &id004
   - h3
   up: 11
   down: 55
   auth-str: dongtaiwang.com
-- name: 美国@32.1MB/s
-  port: 9002
-  server: 138.199.35.208
+- name: node_6069@0.3MB/s
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
-  tls: true
-  type: http
-- name: 新加坡@5.2MB/s
-  server: 66.80.2.252
-  port: 62000
-  type: socks5
-  username: usereb7d
-  password: c0a34a
-  skip-cert-verify: false
-- name: 法国@3.0MB/s
+  alpn: &id001
+  - h3
+  udp: true
+- name: 拉脱维亚@22.7MB/s
   port: 443
-  server: 103.82.101.43
+  server: 185.219.159.16
   skip-cert-verify: true
-  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: 美国@27.0MB/s
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 罗马尼亚@5.1MB/s
+- name: 罗马尼亚@未测速
   port: 9002
   server: 193.176.84.27
   skip-cert-verify: true
@@ -275,82 +247,39 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- type: hysteria
-  name: 美国@2.2MB/s
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
+- name: 罗马尼亚@未测速#2
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
   tls: true
-  servername: bing.com
+  type: http
+- name: node_6588@5.8MB/s
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
-  alpn: &id008
+  alpn: &id002
   - h3
-  up: 20
-  down: 20
-  auth-str: dongtaiwang.com
-- name: node_6069@2.4MB/s
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  protocol: udp
+  up: 11
+  down: 55
+- name: 法国@未测速#4
+  port: 23856
+  server: 51.159.225.196
   skip-cert-verify: true
-  alpn: &id004
-  - h3
+  tls: true
+  type: http
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国@19.7MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 13.36.234.143
-  type: ss
-  udp: true
-- name: 美国@未测速
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-- name: 荷兰@未测速#2
+- name: 罗马尼亚@8.8MB/s
   port: 9002
-  server: 84.17.47.148
+  server: 193.176.84.31
   skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
-  udp: true
-- name: 法国@未测速
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚@未测速
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- auth: 41edb44c8e
-  name: 俄罗斯@11.6MB/s
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  tls: false
-  type: hysteria2
-- name: 荷兰@13.4MB/s
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  sni: 52c40907.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
-- name: 罗马尼亚@未测速#2
+- name: 罗马尼亚@未测速#3
   port: 9002
   server: 193.176.84.36
   skip-cert-verify: true
@@ -364,47 +293,93 @@ proxies:
   username: UBXich0K
   password: VvUAFi2E
   skip-cert-verify: false
-- name: 荷兰@未测速#3
-  port: 9002
-  server: 84.17.47.147
+- type: ss
+  name: 英国@0.3MB/s
+  server: 2a0e:4007:7:82::1000
+  port: 27310
+  password: vYLMa9Au7wjadvHd7xeB6A==
+  cipher: 2022-blake3-aes-128-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 法国@未测速#5
+  port: 19362
+  server: 51.159.225.197
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: 德国@未测速
+- name: 荷兰@13.4MB/s
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  tls: true
+  type: http
+  username: testuser1
+- name: 新加坡@未测速
+  server: 66.80.2.252
+  port: 62000
+  type: socks5
+  username: usereb7d
+  password: c0a34a
+  skip-cert-verify: false
+- auth: 41edb44c8e
+  name: 俄罗斯@1.0MB/s
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  tls: false
+  type: hysteria2
+- name: 荷兰@1.1MB/s
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- type: hysteria
+  name: 美国@2.2MB/s
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn: &id003
+  - h3
+  up: 20
+  down: 20
+  auth-str: dongtaiwang.com
+- name: 荷兰@未测速
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 德国@未测速#3
   port: 9002
   server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
-- name: 罗马尼亚@未测速#3
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 荷兰@7.4MB/s
+  network: xhttp
+  port: 443
+  server: 201.34.142.108
   tls: true
-  type: http
-- name: 罗马尼亚@未测速#4
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 丹麦@未测速
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: vless
   udp: true
-- name: 俄罗斯@0.5MB/s
-  port: 1446
-  server: 46.29.166.134
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 丹麦@未测速#2
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
+- name: 丹麦@未测速
   port: 9002
   server: 158.173.154.5
   skip-cert-verify: true
@@ -418,81 +393,9 @@ proxies:
   username: paZFN3JA
   password: EGJDy5Kg
   skip-cert-verify: false
-- name: 荷兰@0.5MB/s
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 拉脱维亚@22.7MB/s
+- name: 拉脱维亚@25.1MB/s
   port: 443
-  server: 185.219.159.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国@2.5MB/s#2
-  server: ssr2.762988.xyz
-  port: 33336
-  type: ssr
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-- name: 巴西 004@20.1MB/s
-  type: vless
-  network: xhttp
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  servername: ru-nltw1.wemakecode.ru
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts: &id001
-    host: ru-nltw1.wemakecode.ru
-    mode: auto
-    path: /api/v2/nl-xhttp/
-- client-fingerprint: chrome
-  name: 荷兰@7.4MB/s
-  network: xhttp
-  port: 443
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts: &id006
-    mode: auto
-    path: /assets/nlrelay01/
-- name: 罗马尼亚@8.8MB/s
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 美国@1.0MB/s
-  server: brd.superproxy.io
-  port: 44445
-  type: http
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90
-  password: wxm83mqupmpl
-  tls: true
-  skip-cert-verify: false
-- name: 荷兰@0.7MB/s
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 荷兰@1.1MB/s
-  port: 9002
-  server: 84.17.47.123
+  server: 185.219.159.15
   skip-cert-verify: true
   tls: true
   type: http
@@ -504,6 +407,65 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 丹麦@未测速#2
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 罗马尼亚@未测速#4
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 巴西 004@20.1MB/s
+  type: vless
+  network: xhttp
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+- name: 荷兰@未测速#2
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 罗马尼亚@未测速#5
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 荷兰@0.5MB/s
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 荷兰@未测速#3
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: 荷兰@未测速#4
   port: 9002
   server: 84.17.47.125
@@ -511,7 +473,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn: &id002
+- alpn:
   - h2
   - http/1.1
   client-fingerprint: unsafe
@@ -524,7 +486,7 @@ proxies:
   type: vless
   udp: true
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xhttp-opts: &id003
+  xhttp-opts:
     host: res-g4wj.sagereef.org
     mode: auto
     path: /api/v1/media/upload/
@@ -535,6 +497,48 @@ proxies:
     sc-min-posts-interval-ms: 30
     x-padding-bytes: 100-1000
   xudp: true
+- client-fingerprint: chrome
+  name: 香港@4.7MB/s
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: 荷兰@未测速#5
+  server: 5.255.113.177
+  port: 1080
+  type: socks5
+  skip-cert-verify: false
+- name: 美国@未测速#6
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+- name: 俄罗斯@0.5MB/s
+  port: 1446
+  server: 46.29.166.134
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 美国@2.5MB/s
+  server: ssr2.762988.xyz
+  port: 33336
+  type: ssr
+  cipher: chacha20-ietf
+  password: dongtaiwang.com
+  protocol: auth_chain_a
+  obfs: tls1.2_ticket_auth
+- name: 美国@1.0MB/s
+  server: brd.superproxy.io
+  port: 44445
+  type: http
+  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90
+  password: wxm83mqupmpl
+  tls: true
+  skip-cert-verify: false
 - name: 美国@0.4MB/s
   password: afacef5b14b6e315f63a996d
   port: 8443
@@ -552,7 +556,7 @@ proxies:
   udp: true
   sni: www.biliimg.com
 - client-fingerprint: chrome
-  name: 美国@未测速#2
+  name: 美国@未测速#7
   network: ws
   port: 443
   server: rab.bsbb.cc
@@ -565,121 +569,8 @@ proxies:
     headers:
       Host: rab.bsbb.cc
     path: /vless
-- name: 韩国@1.0MB/s
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: 美国@TG15.1MB/s
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 巴西 004@TG12.8MB/s
-  type: vless
-  network: xhttp
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  servername: ru-nltw1.wemakecode.ru
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts: *id001
-- type: ss
-  name: 英国@TG12.7MB/s
-  server: 2a0e:4007:7:82::1000
-  port: 27310
-  password: vYLMa9Au7wjadvHd7xeB6A==
-  cipher: 2022-blake3-aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 法国@TG12.4MB/s
-  port: 443
-  server: 103.82.101.43
-  skip-cert-verify: true
-  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 美国@TG11.9MB/s
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国@TG11.9MB/s#2
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 法国@TG11.8MB/s
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国@TG11.8MB/s
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-- alpn: *id002
-  client-fingerprint: unsafe
-  name: RS@TG11.6MB/s
-  network: xhttp
-  port: 443
-  server: 188.114.98.0
-  servername: res-g4wj.sagereef.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  xhttp-opts: *id003
-  xudp: true
-- name: node_6069@TG11.1MB/s
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn: *id004
-  udp: true
-- name: 德国@TG10.7MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 立陶宛@TG10.3MB/s
-  port: 443
-  server: 89.124.11.9
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 罗马尼亚@TG9.2MB/s
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 美国@TG8.6MB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
 - auth: 41edb44c8e
-  name: 俄罗斯@TG8.1MB/s
+  name: 俄罗斯@TG2.3MB/s
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -688,57 +579,24 @@ proxies:
   tls: false
   type: hysteria2
 - type: anytls
-  name: 香港@TG7.6MB/s
-  server: ibsdsf.df6h451rh.xin
+  name: 台湾@TG0.7MB/s
+  server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
   tls: true
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国@TG7.5MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 13.36.234.143
-  type: ss
+- name: node_6069@TG0.7MB/s
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::17
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn: *id001
   udp: true
-- name: 德国@TG7.4MB/s
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 墨西哥@TG7.1MB/s
-  server: 72.57.228.30
-  port: 62000
-  type: socks5
-  username: UBXich0K
-  password: VvUAFi2E
-  skip-cert-verify: false
-- name: 德国@TG7.0MB/s
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 丹麦@TG7.0MB/s
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 台湾@TG7.0MB/s
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 台湾@TG6.9MB/s
+- name: 台湾@TG0.6MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -746,260 +604,28 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 台湾@TG6.8MB/s
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: 荷兰@TG6.5MB/s
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 荷兰@TG6.3MB/s
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 82.196.9.7
-  sni: 52c40907.acsnet.co
-  tls: true
-  type: http
-  username: testuser1
-- name: 丹麦@TG6.1MB/s
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚@TG6.1MB/s
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 法国@TG6.0MB/s
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 荷兰@TG5.9MB/s
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: node_6588@TG5.8MB/s
+- name: node_6588@TG0.5MB/s
   type: hysteria
   server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
-  alpn: *id005
+  alpn: *id002
   protocol: udp
   up: 11
   down: 55
-- type: trojan
-  name: 美国@TG5.8MB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  servername: hk.catxstar.com
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 美国@TG5.7MB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 罗马尼亚@TG5.2MB/s
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 日本@TG5.0MB/s
-  server: 103.248.150.50
-  port: 42000
-  type: socks5
-  username: paZFN3JA
-  password: EGJDy5Kg
-  skip-cert-verify: false
-- name: 罗马尼亚@TG4.9MB/s
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 拉脱维亚@TG4.7MB/s
+- type: anytls
+  name: 香港@TG0.4MB/s
+  server: ibsdsf.df6h451rh.xin
   port: 443
-  server: 185.219.159.15
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 荷兰@TG4.5MB/s
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 荷兰@TG4.5MB/s#2
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚@TG4.3MB/s
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- client-fingerprint: chrome
-  name: 香港@TG4.0MB/s
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- type: vless
-  name: 俄罗斯@TG3.2MB/s
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  sni: bdc5a0t.lt4.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-- type: vless
-  name: SC@TG3.0MB/s
-  server: 196.196.148.234
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
-  sni: 8cc3e3t.us12.safetunn.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-- name: 罗马尼亚@TG2.8MB/s
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: vless
-  name: 德国@TG2.6MB/s
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- client-fingerprint: chrome
-  name: 荷兰@TG2.5MB/s
-  network: xhttp
-  port: 443
-  server: 201.34.142.108
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts: *id006
-- name: 拉脱维亚@TG2.4MB/s
-  port: 443
-  server: 185.219.159.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- type: vless
-  name: 俄罗斯@TG2.4MB/s
-  server: 46.8.220.11
-  port: 443
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-  udp: true
-  tls: true
-  servername: tvsportslive.fr
-  sni: tvsportslive.fr
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: 4a6efd81
 - type: hysteria
-  name: 美国@TG2.3MB/s
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn: *id007
-  up: 11
-  down: 55
-  auth-str: dongtaiwang.com
-- name: 荷兰@TG2.3MB/s
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 荷兰@TG2.3MB/s#2
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- type: hysteria
-  name: 美国@TG2.2MB/s
+  name: 美国@TG0.3MB/s
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -1007,64 +633,55 @@ proxies:
   servername: bing.com
   sni: bing.com
   skip-cert-verify: true
-  alpn: *id008
+  alpn: *id003
   up: 20
   down: 20
   auth-str: dongtaiwang.com
-- name: 荷兰@TG1.9MB/s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 法国@TG1.5MB/s
+- client-fingerprint: chrome
+  name: 台湾@TG0.2MB/s
+  password: 0324fbc29561
   port: 443
-  server: 82.66.235.221
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
+  sni: px.ads.linkedin.com
+  type: anytls
   udp: true
-  x-toolall-mihomo: true
-- name: 美国@TG1.5MB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- type: vless
-  name: 瑞士@TG1.4MB/s
-  server: 194.147.173.117
+- name: 德国@TG0.2MB/s
   port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
+  server: 172.64.68.89
+  skip-cert-verify: true
   tls: true
-  servername: uk1.connectsuite.org
-  sni: uk1.connectsuite.org
+  type: http
+- name: 德国@TG0.2MB/s#2
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- type: hysteria
+  name: 美国@TG0.2MB/s
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn: *id004
+  up: 11
+  down: 55
+  auth-str: dongtaiwang.com
+- type: ss
+  name: 英国@TG0.1MB/s
+  server: 2a0e:4007:7:82::1000
+  port: 27310
+  password: vYLMa9Au7wjadvHd7xeB6A==
+  cipher: 2022-blake3-aes-128-gcm
+  udp: true
+  tls: false
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 - type: vless
-  name: 印度@TG1.4MB/s
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  udp: true
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  sni: xray-ikmqcro3-rapid-river-6.cloady.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /c54a815e676d9acc
-- type: vless
-  name: 爱沙尼亚@TG1.0MB/s
+  name: 爱沙尼亚@TG0.1MB/s
   server: 212.2.36.103
   port: 443
   uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
@@ -1078,365 +695,452 @@ proxies:
   reality-opts:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
-- type: anytls
-  name: 台湾@TG0.9MB/s
-  server: rtifgjdr.df6h451rh.xin
+- client-fingerprint: chrome
+  name: 台湾@TG0.1MB/s
+  password: 0324fbc29561
   port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
   sni: docs.microsoft.com
-  skip-cert-verify: true
-- type: vless
-  name: 芬兰@TG0.6MB/s
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  sni: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: 美国@TG0.6MB/s
-  password: afacef5b14b6e315f63a996d
-  port: 8443
-  server: 72.249.200.68
-  skip-cert-verify: true
   type: anytls
   udp: true
-- type: vless
-  name: 爱沙尼亚@TG0.6MB/s
-  server: 89.150.40.253
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 台湾@TG0.1MB/s#2
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- type: trojan
+  name: 美国@TG0.0MB/s
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
   tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: 法国@TG0.5MB/s
+  client-fingerprint: chrome
+- name: 法国@TG0.0MB/s
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国 1188@TG0.3MB/s
-  type: vless
-  network: ws
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  servername: site.check-looks.space
-  skip-cert-verify: false
+- name: 罗马尼亚@TG0.0MB/s
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
+  type: http
+- name: 罗马尼亚@TG0.0MB/s#2
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 美国@TG0.0MB/s#2
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 美国@TG0.0MB/s#3
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
-- type: vless
-  name: 俄罗斯@TG0.1MB/s
-  server: 45.92.143.22
+  x-toolall-mihomo: true
+- name: 拉脱维亚@TG0.0MB/s
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
+  server: 185.219.159.15
+  skip-cert-verify: true
   tls: true
-  servername: 95e489t.pl17.hopnode.icu
-  sni: 95e489t.pl17.hopnode.icu
+  type: http
+  udp: true
+- name: 日本@TG0.0MB/s
+  server: 103.248.150.50
+  port: 42000
+  type: socks5
+  username: paZFN3JA
+  password: EGJDy5Kg
   skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-- type: vless
-  name: 波兰@TG0.1MB/s
-  server: 199.19.77.70
+- name: 立陶宛@TG0.0MB/s
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  udp: true
+  server: 89.124.11.9
+  skip-cert-verify: true
   tls: true
-  servername: da1c91t.es2.hopnode.icu
-  sni: da1c91t.es2.hopnode.icu
+  type: http
+- name: 荷兰@TG0.0MB/s
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 美国@TG0.0MB/s#4
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 拉脱维亚@TG0.0MB/s#2
+  port: 443
+  server: 185.219.159.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 罗马尼亚@TG0.0MB/s#3
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 荷兰@TG0.0MB/s#2
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 罗马尼亚@TG0.0MB/s#4
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 墨西哥@TG0.0MB/s
+  server: 72.57.228.30
+  port: 62000
+  type: socks5
+  username: UBXich0K
+  password: VvUAFi2E
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-- name: 印尼@TG0.1MB/s
+- name: 丹麦@TG0.0MB/s
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 法国@TG0.0MB/s#2
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 印尼@TG0.0MB/s
   server: 202.155.99.212
   port: 62000
   type: socks5
   username: gebHTLF6
   password: APJ7RmY9
   skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /x
-  name: 美国@TG0.0MB/s
-  network: http
-  port: 52080
-  server: 172.245.106.236
+- name: 荷兰@TG0.0MB/s#3
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 82.196.9.7
+  sni: 52c40907.acsnet.co
+  tls: true
+  type: http
+  username: testuser1
+- name: 荷兰@TG0.0MB/s#4
+  port: 9002
+  server: 84.17.47.125
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  tls: true
+  type: http
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: 美国 029@TG0.0MB/s
-  type: vmess
-  network: http
-  server: 172.245.106.236
-  port: 23567
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: 法国@TG0.0MB/s#3
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
-  tls: false
+  sub_tag: P002-260618
+  tls: true
+  type: http
   udp: true
-  alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /x
+  x-toolall-mihomo: true
+- name: 丹麦@TG0.0MB/s#2
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 法国@TG0.0MB/s#4
+  port: 443
+  server: 141.94.16.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 罗马尼亚@TG0.0MB/s#5
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
 proxy-groups:
 - name: 🌐 可用节点
   type: select
   proxies:
   - ⚡ 高速节点
-  - 香港@27.6MB/s
+  - 台湾@1.2MB/s
   - 台湾@19.7MB/s
-  - 香港@4.7MB/s
-  - 台湾@23.2MB/s
   - 台湾@13.6MB/s
-  - 台湾@12.2MB/s
-  - 台湾@9.9MB/s
-  - 泰国@28.2MB/s
-  - 泰国@41.3MB/s
-  - 印尼@14.9MB/s
-  - 英国@22.9MB/s
-  - 法国@1.2MB/s
-  - 德国@15.6MB/s
-  - 法国@15.4MB/s
-  - 美国@27.4MB/s
-  - 德国@14.3MB/s
-  - node_6588@5.8MB/s
-  - 拉脱维亚@25.1MB/s
-  - 荷兰@未测速
-  - 美国@24.6MB/s
-  - 法国@30.1MB/s
-  - 美国@17.9MB/s
-  - 法国@3.2MB/s
-  - 美国@2.5MB/s
-  - 美国@32.1MB/s
-  - 新加坡@5.2MB/s
-  - 法国@3.0MB/s
-  - 美国@27.0MB/s
-  - 罗马尼亚@5.1MB/s
-  - 立陶宛@17.7MB/s
-  - 美国@2.2MB/s
-  - node_6069@2.4MB/s
-  - 德国@19.7MB/s
-  - 美国@未测速
-  - 荷兰@未测速#2
+  - 台湾@未测速
+  - 香港@0.6MB/s
+  - 台湾@未测速#2
+  - 泰国@未测速
+  - 韩国@2.1MB/s
+  - 泰国@未测速#2
   - 法国@未测速
-  - 罗马尼亚@未测速
-  - 俄罗斯@11.6MB/s
-  - 荷兰@13.4MB/s
-  - 罗马尼亚@未测速#2
-  - 墨西哥@15.9MB/s
-  - 荷兰@未测速#3
+  - 法国@未测速#2
+  - 德国@0.7MB/s
+  - 法国@未测速#3
+  - 美国@17.9MB/s
+  - 美国@未测速
+  - 美国@未测速#2
   - 德国@未测速
-  - 罗马尼亚@未测速#3
-  - 罗马尼亚@未测速#4
-  - 丹麦@未测速
-  - 俄罗斯@0.5MB/s
-  - 丹麦@未测速#2
-  - 日本@未测速
-  - 荷兰@0.5MB/s
+  - 法国@3.2MB/s
+  - 德国@未测速#2
+  - 美国@未测速#3
+  - 印尼@未测速
+  - 美国@未测速#4
+  - 美国@未测速#5
+  - node_6069@0.3MB/s
   - 拉脱维亚@22.7MB/s
-  - 美国@2.5MB/s#2
-  - 巴西 004@20.1MB/s
-  - 荷兰@7.4MB/s
+  - 罗马尼亚@未测速
+  - 立陶宛@17.7MB/s
+  - 罗马尼亚@未测速#2
+  - node_6588@5.8MB/s
+  - 法国@未测速#4
   - 罗马尼亚@8.8MB/s
-  - 美国@1.0MB/s
-  - 荷兰@0.7MB/s
+  - 罗马尼亚@未测速#3
+  - 墨西哥@15.9MB/s
+  - 英国@0.3MB/s
+  - 法国@未测速#5
+  - 荷兰@13.4MB/s
+  - 新加坡@未测速
+  - 俄罗斯@1.0MB/s
   - 荷兰@1.1MB/s
+  - 美国@2.2MB/s
+  - 荷兰@未测速
+  - 德国@未测速#3
+  - 荷兰@7.4MB/s
+  - 丹麦@未测速
+  - 日本@未测速
+  - 拉脱维亚@25.1MB/s
   - 荷兰@7.2MB/s
+  - 丹麦@未测速#2
+  - 罗马尼亚@未测速#4
+  - 巴西 004@20.1MB/s
+  - 荷兰@未测速#2
+  - 罗马尼亚@未测速#5
+  - 荷兰@0.5MB/s
+  - 荷兰@未测速#3
   - 荷兰@未测速#4
   - RS@24.6MB/s
+  - 香港@4.7MB/s
+  - 荷兰@未测速#5
+  - 美国@未测速#6
+  - 俄罗斯@0.5MB/s
+  - 美国@2.5MB/s
+  - 美国@1.0MB/s
   - 美国@0.4MB/s
   - 美国 020@20.6MB/s
-  - 美国@未测速#2
-  - 韩国@1.0MB/s
+  - 美国@未测速#7
 - name: ⚡ 高速节点
   type: select
   proxies:
-  - 泰国@41.3MB/s
-  - 美国@32.1MB/s
-  - 法国@30.1MB/s
-  - 泰国@28.2MB/s
-  - 香港@27.6MB/s
-  - 美国@27.4MB/s
-  - 美国@27.0MB/s
-  - 拉脱维亚@25.1MB/s
-  - RS@24.6MB/s
-  - 美国@24.6MB/s
-  - 台湾@23.2MB/s
+  - 台湾@1.2MB/s
+  - 台湾@19.7MB/s
+  - 台湾@13.6MB/s
+  - 台湾@未测速
+  - 香港@0.6MB/s
+  - 台湾@未测速#2
+  - 泰国@未测速
+  - 韩国@2.1MB/s
+  - 泰国@未测速#2
+  - 法国@未测速
+  - 法国@未测速#2
+  - 德国@0.7MB/s
+  - 法国@未测速#3
+  - 美国@17.9MB/s
+  - 美国@未测速
+  - 美国@未测速#2
+  - 德国@未测速
+  - 法国@3.2MB/s
+  - 德国@未测速#2
+  - 美国@未测速#3
+  - 印尼@未测速
+  - 美国@未测速#4
+  - 美国@未测速#5
+  - node_6069@0.3MB/s
   - 拉脱维亚@22.7MB/s
+  - 罗马尼亚@未测速
+  - 立陶宛@17.7MB/s
+  - 罗马尼亚@未测速#2
+  - node_6588@5.8MB/s
+  - 法国@未测速#4
+  - 罗马尼亚@8.8MB/s
+  - 罗马尼亚@未测速#3
+  - 墨西哥@15.9MB/s
+  - 英国@0.3MB/s
+  - 法国@未测速#5
+  - 荷兰@13.4MB/s
+  - 新加坡@未测速
+  - 俄罗斯@1.0MB/s
+  - 荷兰@1.1MB/s
+  - 美国@2.2MB/s
+  - 荷兰@未测速
+  - 德国@未测速#3
+  - 荷兰@7.4MB/s
+  - 丹麦@未测速
+  - 日本@未测速
+  - 拉脱维亚@25.1MB/s
+  - 荷兰@7.2MB/s
+  - 丹麦@未测速#2
+  - 罗马尼亚@未测速#4
+  - 巴西 004@20.1MB/s
+  - 荷兰@未测速#2
+  - 罗马尼亚@未测速#5
+  - 荷兰@0.5MB/s
+  - 荷兰@未测速#3
+  - 荷兰@未测速#4
+  - RS@24.6MB/s
+  - 香港@4.7MB/s
+  - 荷兰@未测速#5
+  - 美国@未测速#6
+  - 俄罗斯@0.5MB/s
+  - 美国@2.5MB/s
+  - 美国@1.0MB/s
+  - 美国@0.4MB/s
+  - 美国 020@20.6MB/s
+  - 美国@未测速#7
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 泰国@41.3MB/s
-  - 美国@32.1MB/s
-  - 法国@30.1MB/s
-  - 泰国@28.2MB/s
-  - 香港@27.6MB/s
-  - 美国@27.4MB/s
-  - 美国@27.0MB/s
-  - 拉脱维亚@25.1MB/s
-  - RS@24.6MB/s
-  - 美国@24.6MB/s
-  - 台湾@23.2MB/s
-  - 拉脱维亚@22.7MB/s
+  - 韩国@2.1MB/s
+  - 台湾@1.2MB/s
+  - 俄罗斯@1.0MB/s
+  - 德国@0.7MB/s
+  - 香港@0.6MB/s
+  - 英国@0.3MB/s
+  - node_6069@0.3MB/s
   - 台湾@19.7MB/s
-  - 德国@19.7MB/s
-  - 美国@17.9MB/s
-  - 立陶宛@17.7MB/s
-  - 印尼@14.9MB/s
-  - 德国@14.3MB/s
   - 台湾@13.6MB/s
-  - 台湾@12.2MB/s
-  - 罗马尼亚@8.8MB/s
-  - 荷兰@7.4MB/s
-  - node_6588@5.8MB/s
-  - 新加坡@5.2MB/s
-  - 香港@4.7MB/s
-  - 法国@3.2MB/s
-  - 法国@3.0MB/s
-  - 美国@2.5MB/s
-  - 美国@2.5MB/s#2
-  - 美国@2.2MB/s
-  - 台湾@9.9MB/s
-  - 英国@22.9MB/s
-  - 法国@1.2MB/s
-  - 德国@15.6MB/s
-  - 法国@15.4MB/s
-  - 荷兰@未测速
-  - 罗马尼亚@5.1MB/s
-  - node_6069@2.4MB/s
-  - 美国@未测速
-  - 荷兰@未测速#2
+  - 台湾@未测速
+  - 台湾@未测速#2
+  - 泰国@未测速
+  - 泰国@未测速#2
   - 法国@未测速
-  - 罗马尼亚@未测速
-  - 俄罗斯@11.6MB/s
-  - 荷兰@13.4MB/s
-  - 罗马尼亚@未测速#2
-  - 墨西哥@15.9MB/s
-  - 荷兰@未测速#3
+  - 法国@未测速#2
+  - 法国@未测速#3
+  - 美国@17.9MB/s
+  - 美国@未测速
+  - 美国@未测速#2
   - 德国@未测速
+  - 法国@3.2MB/s
+  - 德国@未测速#2
+  - 美国@未测速#3
+  - 印尼@未测速
+  - 美国@未测速#4
+  - 美国@未测速#5
+  - 拉脱维亚@22.7MB/s
+  - 罗马尼亚@未测速
+  - 立陶宛@17.7MB/s
+  - 罗马尼亚@未测速#2
+  - node_6588@5.8MB/s
+  - 法国@未测速#4
+  - 罗马尼亚@8.8MB/s
   - 罗马尼亚@未测速#3
-  - 罗马尼亚@未测速#4
-  - 丹麦@未测速
-  - 俄罗斯@0.5MB/s
-  - 丹麦@未测速#2
-  - 日本@未测速
-  - 荷兰@0.5MB/s
-  - 巴西 004@20.1MB/s
-  - 美国@1.0MB/s
-  - 荷兰@0.7MB/s
+  - 墨西哥@15.9MB/s
+  - 法国@未测速#5
+  - 荷兰@13.4MB/s
+  - 新加坡@未测速
   - 荷兰@1.1MB/s
+  - 美国@2.2MB/s
+  - 荷兰@未测速
+  - 德国@未测速#3
+  - 荷兰@7.4MB/s
+  - 丹麦@未测速
+  - 日本@未测速
+  - 拉脱维亚@25.1MB/s
   - 荷兰@7.2MB/s
+  - 丹麦@未测速#2
+  - 罗马尼亚@未测速#4
+  - 巴西 004@20.1MB/s
+  - 荷兰@未测速#2
+  - 罗马尼亚@未测速#5
+  - 荷兰@0.5MB/s
+  - 荷兰@未测速#3
   - 荷兰@未测速#4
+  - RS@24.6MB/s
+  - 香港@4.7MB/s
+  - 荷兰@未测速#5
+  - 美国@未测速#6
+  - 俄罗斯@0.5MB/s
+  - 美国@2.5MB/s
+  - 美国@1.0MB/s
   - 美国@0.4MB/s
   - 美国 020@20.6MB/s
-  - 美国@未测速#2
-  - 韩国@1.0MB/s
+  - 美国@未测速#7
 - name: 📱 Telegram
   type: select
   proxies:
-  - 美国@TG15.1MB/s
-  - 巴西 004@TG12.8MB/s
-  - 英国@TG12.7MB/s
-  - 法国@TG12.4MB/s
-  - 美国@TG11.9MB/s
-  - 美国@TG11.9MB/s#2
-  - 法国@TG11.8MB/s
-  - 美国@TG11.8MB/s
-  - RS@TG11.6MB/s
-  - node_6069@TG11.1MB/s
-  - 德国@TG10.7MB/s
-  - 立陶宛@TG10.3MB/s
-  - 罗马尼亚@TG9.2MB/s
-  - 美国@TG8.6MB/s
-  - 俄罗斯@TG8.1MB/s
-  - 香港@TG7.6MB/s
-  - 德国@TG7.5MB/s
-  - 德国@TG7.4MB/s
-  - 墨西哥@TG7.1MB/s
-  - 德国@TG7.0MB/s
-  - 丹麦@TG7.0MB/s
-  - 台湾@TG7.0MB/s
-  - 台湾@TG6.9MB/s
-  - 台湾@TG6.8MB/s
-  - 荷兰@TG6.5MB/s
-  - 荷兰@TG6.3MB/s
-  - 丹麦@TG6.1MB/s
-  - 罗马尼亚@TG6.1MB/s
-  - 法国@TG6.0MB/s
-  - 荷兰@TG5.9MB/s
-  - node_6588@TG5.8MB/s
-  - 美国@TG5.8MB/s
-  - 美国@TG5.7MB/s
-  - 罗马尼亚@TG5.2MB/s
-  - 日本@TG5.0MB/s
-  - 罗马尼亚@TG4.9MB/s
-  - 拉脱维亚@TG4.7MB/s
-  - 荷兰@TG4.5MB/s
-  - 荷兰@TG4.5MB/s#2
-  - 罗马尼亚@TG4.3MB/s
-  - 香港@TG4.0MB/s
-  - 俄罗斯@TG3.2MB/s
-  - SC@TG3.0MB/s
-  - 罗马尼亚@TG2.8MB/s
-  - 德国@TG2.6MB/s
-  - 荷兰@TG2.5MB/s
-  - 拉脱维亚@TG2.4MB/s
-  - 俄罗斯@TG2.4MB/s
-  - 美国@TG2.3MB/s
-  - 荷兰@TG2.3MB/s
-  - 荷兰@TG2.3MB/s#2
-  - 美国@TG2.2MB/s
-  - 荷兰@TG1.9MB/s
-  - 法国@TG1.5MB/s
-  - 美国@TG1.5MB/s
-  - 瑞士@TG1.4MB/s
-  - 印度@TG1.4MB/s
-  - 爱沙尼亚@TG1.0MB/s
-  - 台湾@TG0.9MB/s
-  - 芬兰@TG0.6MB/s
-  - 美国@TG0.6MB/s
-  - 爱沙尼亚@TG0.6MB/s
-  - 法国@TG0.5MB/s
-  - 美国 1188@TG0.3MB/s
-  - 俄罗斯@TG0.1MB/s
-  - 波兰@TG0.1MB/s
-  - 印尼@TG0.1MB/s
+  - 俄罗斯@TG2.3MB/s
+  - 台湾@TG0.7MB/s
+  - node_6069@TG0.7MB/s
+  - 台湾@TG0.6MB/s
+  - node_6588@TG0.5MB/s
+  - 香港@TG0.4MB/s
+  - 美国@TG0.3MB/s
+  - 台湾@TG0.2MB/s
+  - 德国@TG0.2MB/s
+  - 德国@TG0.2MB/s#2
+  - 美国@TG0.2MB/s
+  - 英国@TG0.1MB/s
+  - 爱沙尼亚@TG0.1MB/s
+  - 台湾@TG0.1MB/s
+  - 台湾@TG0.1MB/s#2
   - 美国@TG0.0MB/s
-  - 美国 029@TG0.0MB/s
+  - 法国@TG0.0MB/s
+  - 罗马尼亚@TG0.0MB/s
+  - 罗马尼亚@TG0.0MB/s#2
+  - 美国@TG0.0MB/s#2
+  - 美国@TG0.0MB/s#3
+  - 拉脱维亚@TG0.0MB/s
+  - 日本@TG0.0MB/s
+  - 立陶宛@TG0.0MB/s
+  - 荷兰@TG0.0MB/s
+  - 美国@TG0.0MB/s#4
+  - 拉脱维亚@TG0.0MB/s#2
+  - 罗马尼亚@TG0.0MB/s#3
+  - 荷兰@TG0.0MB/s#2
+  - 罗马尼亚@TG0.0MB/s#4
+  - 墨西哥@TG0.0MB/s
+  - 丹麦@TG0.0MB/s
+  - 法国@TG0.0MB/s#2
+  - 印尼@TG0.0MB/s
+  - 荷兰@TG0.0MB/s#3
+  - 荷兰@TG0.0MB/s#4
+  - 法国@TG0.0MB/s#3
+  - 丹麦@TG0.0MB/s#2
+  - 法国@TG0.0MB/s#4
+  - 罗马尼亚@TG0.0MB/s#5
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - DOMAIN-SUFFIX,lan,DIRECT
