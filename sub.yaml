@@ -1,8 +1,8 @@
 # ============================================================
 #  本地实测节点订阅  (node-checker 自动生成,请勿手动修改)
 # ------------------------------------------------------------
-#  实测通过: 49 个   其中高速档: 4 个
-#  实测日期: 2026-12-13 00:41
+#  实测通过: 49 个   其中高速档: 3 个
+#  实测日期: 2026-12-13 00:45
 #  模式: 晚高峰复测(只重测现有节点,未重新抓取)
 #
 #  节点名 = 地区@本机实测速率(地区按真实出口 IP 校正,速率是本机实测):
@@ -53,16 +53,7 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- client-fingerprint: chrome
-  name: 台湾@1.1MB/s
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: 台湾@1.5MB/s
+- name: 台湾@0.8MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -71,7 +62,7 @@ proxies:
   type: anytls
   udp: true
 - type: anytls
-  name: 台湾@1.5MB/s#2
+  name: 台湾@1.0MB/s
   server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
@@ -79,17 +70,33 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 泰国@0.9MB/s
+- name: 泰国@1.3MB/s
+  server: 103.14.164.202
+  port: 42000
+  type: socks5
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  skip-cert-verify: false
+- client-fingerprint: chrome
+  name: 台湾@1.9MB/s
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: 韩国@0.7MB/s
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- name: 泰国@1.4MB/s
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.30
   skip-cert-verify: true
   type: socks5
   username: route164JIa2CBPxfy
-- name: 韩国@2.5MB/s
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
 - name: 印尼@0.0MB/s
   server: 202.155.99.212
   port: 62000
@@ -97,19 +104,6 @@ proxies:
   username: gebHTLF6
   password: APJ7RmY9
   skip-cert-verify: false
-- name: 泰国@1.1MB/s
-  server: 103.14.164.202
-  port: 42000
-  type: socks5
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  skip-cert-verify: false
-- name: 德国@1.1MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
 - type: ss
   name: 英国@0.3MB/s
   server: 2a0e:4007:7:82::1000
@@ -128,6 +122,12 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: 德国@0.4MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: 德国@0.5MB/s
   port: 443
   server: 172.64.69.89
@@ -291,15 +291,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 41edb44c8e
-  name: 俄罗斯@4.0MB/s
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 香港@0.9MB/s
   password: 0324fbc29561
@@ -358,6 +349,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- auth: 41edb44c8e
+  name: 俄罗斯@2.2MB/s
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  tls: false
+  type: hysteria2
 - name: 美国@0.1MB/s#2
   password: 75bPoRcB
   port: 62000
@@ -533,16 +533,16 @@ proxy-groups:
   proxies:
   - ⚡ 高速节点
   - 香港@0.5MB/s
-  - 台湾@1.1MB/s
-  - 台湾@1.5MB/s
-  - 台湾@1.5MB/s#2
-  - 泰国@0.9MB/s
-  - 韩国@2.5MB/s
+  - 台湾@0.8MB/s
+  - 台湾@1.0MB/s
+  - 泰国@1.3MB/s
+  - 台湾@1.9MB/s
+  - 韩国@0.7MB/s
+  - 泰国@1.4MB/s
   - 印尼@0.0MB/s
-  - 泰国@1.1MB/s
-  - 德国@1.1MB/s
   - 英国@0.3MB/s
   - 法国@0.0MB/s
+  - 德国@0.4MB/s
   - 德国@0.5MB/s
   - 美国@0.0MB/s
   - 台湾@0.2MB/s
@@ -565,7 +565,6 @@ proxy-groups:
   - 美国@0.4MB/s
   - 墨西哥@0.0MB/s
   - 罗马尼亚@0.0MB/s#4
-  - 俄罗斯@4.0MB/s
   - 香港@0.9MB/s
   - 荷兰@0.0MB/s
   - 德国@0.0MB/s
@@ -574,6 +573,7 @@ proxy-groups:
   - 荷兰@0.0MB/s#2
   - 荷兰@0.0MB/s#3
   - 荷兰@0.0MB/s#4
+  - 俄罗斯@2.2MB/s
   - 美国@0.1MB/s#2
   - 美国@0.3MB/s
   - 荷兰@0.0MB/s#5
@@ -584,62 +584,61 @@ proxy-groups:
 - name: ⚡ 高速节点
   type: select
   proxies:
-  - 俄罗斯@4.0MB/s
-  - 韩国@2.5MB/s
-  - 台湾@1.5MB/s#2
-  - 台湾@1.5MB/s
+  - 台湾@1.9MB/s
+  - 泰国@1.4MB/s
+  - 泰国@1.3MB/s
 - name: 🤖 AI 专用
   type: select
   proxies:
   - 🌐 可用节点
-  - 俄罗斯@4.0MB/s
-  - 韩国@2.5MB/s
-  - 台湾@1.5MB/s#2
-  - 台湾@1.5MB/s
-  - 德国@1.1MB/s
-  - 泰国@1.1MB/s
-  - 台湾@1.1MB/s
-  - 泰国@0.9MB/s
-  - 香港@0.9MB/s
+  - 俄罗斯@2.2MB/s
+  - 台湾@1.9MB/s
+  - 泰国@1.4MB/s
+  - 泰国@1.3MB/s
+  - 台湾@1.0MB/s
+  - 台湾@0.8MB/s
+  - 韩国@0.7MB/s
+  - 德国@0.4MB/s
   - 香港@0.5MB/s
-  - 德国@0.5MB/s
-  - node_6069@0.4MB/s
-  - 美国@0.4MB/s
-  - 英国@0.3MB/s
-  - 美国@0.3MB/s
-  - 台湾@0.2MB/s
-  - 法国@0.1MB/s
-  - 美国@0.1MB/s#2
-  - 美国@0.1MB/s
-  - 法国@0.0MB/s#2
-  - 美国@0.0MB/s#4
-  - 德国@0.0MB/s
   - 印尼@0.0MB/s
-  - 美国@0.0MB/s#3
-  - 拉脱维亚@0.0MB/s
-  - 美国@0.0MB/s
+  - 英国@0.3MB/s
   - 法国@0.0MB/s
-  - 拉脱维亚@0.0MB/s#2
-  - 罗马尼亚@0.0MB/s#5
-  - 日本@0.0MB/s
-  - 罗马尼亚@0.0MB/s#3
-  - 丹麦@0.0MB/s#2
-  - 丹麦@0.0MB/s
-  - 立陶宛@0.0MB/s
-  - 新加坡@0.0MB/s
-  - 墨西哥@0.0MB/s
+  - 德国@0.5MB/s
+  - 美国@0.0MB/s
+  - 台湾@0.2MB/s
   - 美国@0.0MB/s#2
-  - 法国@0.0MB/s#3
+  - 美国@0.1MB/s
+  - 法国@0.1MB/s
+  - 拉脱维亚@0.0MB/s
+  - 美国@0.0MB/s#3
   - 罗马尼亚@0.0MB/s
   - 罗马尼亚@0.0MB/s#2
-  - 法国@0.0MB/s#5
-  - 荷兰@0.0MB/s#5
+  - 法国@0.0MB/s#2
+  - 新加坡@0.0MB/s
+  - 立陶宛@0.0MB/s
+  - 美国@0.0MB/s#4
+  - 拉脱维亚@0.0MB/s#2
+  - 丹麦@0.0MB/s
+  - node_6069@0.4MB/s
+  - 法国@0.0MB/s#3
+  - 罗马尼亚@0.0MB/s#3
+  - 美国@0.4MB/s
+  - 墨西哥@0.0MB/s
+  - 罗马尼亚@0.0MB/s#4
+  - 香港@0.9MB/s
+  - 荷兰@0.0MB/s
+  - 德国@0.0MB/s
+  - 丹麦@0.0MB/s#2
+  - 日本@0.0MB/s
+  - 荷兰@0.0MB/s#2
   - 荷兰@0.0MB/s#3
   - 荷兰@0.0MB/s#4
-  - 荷兰@0.0MB/s#2
-  - 荷兰@0.0MB/s
+  - 美国@0.1MB/s#2
+  - 美国@0.3MB/s
+  - 荷兰@0.0MB/s#5
+  - 罗马尼亚@0.0MB/s#5
   - 法国@0.0MB/s#4
-  - 罗马尼亚@0.0MB/s#4
+  - 法国@0.0MB/s#5
   - 美国@未连通
 - name: 📱 Telegram
   type: select
