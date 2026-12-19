@@ -7,7 +7,8 @@
 #
 #  节点名 = 地区@本机实测速率(地区按真实出口 IP 校正,速率是本机实测):
 #    香港@12.3MB/s     本机实测下载 98.4 Mbps(÷8 = 12.3 MB/s)
-#    美国@0.0MB/s       本轮测过,但下载超时/低于门槛
+#    美国@0.02MB/s      真实测到了但很慢(<0.1 MB/s 保留两位小数)
+#    美国@0.0MB/s       测过但完全下不到数据(超时/连不上测速源)
 #    美国@未测速       只测了延迟,没轮到测速
 #    美国@未连通       本轮没连上,但还没到淘汰线,先保留
 #    node_6084@16.8MB/s 上游没给地区,保留原 id
@@ -54,7 +55,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 台湾@0.1MB/s
+  name: 台湾@0.07MB/s
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -96,51 +97,51 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国@0.0MB/s
+- name: 美国@0.02MB/s
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国@0.0MB/s#2
+- name: 美国@0.04MB/s
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
   tls: true
   type: http
-- name: 拉脱维亚@0.1MB/s
+- name: 拉脱维亚@0.06MB/s
   port: 443
   server: 185.219.159.16
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 法国@0.0MB/s
+- name: 法国@0.04MB/s
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
-- name: 新加坡@0.0MB/s
+- name: 新加坡@0.04MB/s
   server: 66.80.2.252
   port: 62000
   type: socks5
   username: usereb7d
   password: c0a34a
   skip-cert-verify: false
-- name: 罗马尼亚@0.0MB/s
+- name: 罗马尼亚@0.02MB/s
   port: 9002
   server: 193.176.84.20
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国@0.0MB/s#3
+- name: 美国@0.04MB/s#2
   password: 75bPoRcB
   port: 62000
   server: 216.132.114.27
   type: socks5
   username: JzufiJ62
-- name: 法国@0.0MB/s#2
+- name: 法国@0.04MB/s#2
   port: 443
   server: 103.82.101.43
   skip-cert-verify: true
@@ -150,33 +151,33 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 美国@0.0MB/s#4
+- name: 美国@0.04MB/s#3
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
-- name: 立陶宛@0.0MB/s
+- name: 立陶宛@0.04MB/s
   port: 443
   server: 89.124.11.9
   skip-cert-verify: true
   tls: true
   type: http
-- name: 罗马尼亚@0.0MB/s#2
+- name: 罗马尼亚@0.02MB/s#2
   port: 9002
   server: 193.176.84.36
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 拉脱维亚@0.0MB/s
+- name: 拉脱维亚@0.03MB/s
   port: 443
   server: 185.219.159.15
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 丹麦@0.0MB/s
+- name: 丹麦@0.02MB/s
   port: 9002
   server: 158.173.154.5
   skip-cert-verify: true
@@ -193,7 +194,7 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 法国@0.0MB/s#3
+- name: 法国@0.04MB/s#3
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
@@ -202,34 +203,34 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 德国@0.0MB/s
+- name: 德国@0.01MB/s
   port: 9002
   server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
-- name: 罗马尼亚@0.0MB/s#3
+- name: 罗马尼亚@0.02MB/s#3
   port: 9002
   server: 193.176.84.39
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: http
-- name: 荷兰@0.0MB/s
+- name: 荷兰@0.04MB/s
   port: 9002
   server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 日本@0.0MB/s
+- name: 日本@0.02MB/s
   server: 103.248.150.50
   port: 42000
   type: socks5
   username: paZFN3JA
   password: EGJDy5Kg
   skip-cert-verify: false
-- name: 法国@0.0MB/s#4
+- name: 法国@0.03MB/s
   port: 19362
   server: 51.159.225.197
   skip-cert-verify: true
@@ -245,14 +246,14 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 荷兰@0.0MB/s#2
+- name: 荷兰@0.02MB/s
   port: 9002
   server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 荷兰@0.0MB/s#3
+- name: 荷兰@0.03MB/s
   port: 9002
   server: 84.17.47.147
   skip-cert-verify: true
@@ -313,20 +314,20 @@ proxies:
   protocol: udp
   up: 11
   down: 55
-- name: 法国@0.0MB/s#5
+- name: 法国@0.04MB/s#4
   port: 443
   server: 141.94.16.4
   skip-cert-verify: true
   tls: true
   type: http
-- name: 美国@0.0MB/s#5
+- name: 美国@0.04MB/s#4
   port: 9002
   server: 138.199.35.219
   skip-cert-verify: true
   sni: 138.199.35.219
   tls: true
   type: http
-- name: 荷兰@0.0MB/s#4
+- name: 荷兰@0.04MB/s#2
   password: e4b72b531a2d10900519
   port: 443
   server: 82.196.9.7
@@ -334,21 +335,21 @@ proxies:
   tls: true
   type: http
   username: testuser1
-- name: 法国@0.0MB/s#6
+- name: 法国@0.01MB/s
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 罗马尼亚@0.0MB/s#4
+- name: 罗马尼亚@0.03MB/s
   port: 9002
   server: 193.176.84.24
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 美国@0.0MB/s#6
+- name: 美国@0.02MB/s#2
   port: 9002
   server: 138.199.35.200
   skip-cert-verify: true
@@ -356,7 +357,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 罗马尼亚@0.0MB/s#5
+- name: 罗马尼亚@0.03MB/s#2
   port: 9002
   server: 193.176.84.31
   skip-cert-verify: true
@@ -553,47 +554,47 @@ proxy-groups:
   type: select
   proxies:
   - 台湾@0.6MB/s
-  - 台湾@0.1MB/s
+  - 台湾@0.07MB/s
   - 台湾@0.3MB/s
   - 泰国@0.3MB/s
   - 泰国@0.4MB/s
   - 德国@0.3MB/s
   - 德国@0.4MB/s
-  - 美国@0.0MB/s
-  - 美国@0.0MB/s#2
-  - 拉脱维亚@0.1MB/s
-  - 法国@0.0MB/s
-  - 新加坡@0.0MB/s
-  - 罗马尼亚@0.0MB/s
-  - 美国@0.0MB/s#3
-  - 法国@0.0MB/s#2
-  - 美国@0.0MB/s#4
-  - 立陶宛@0.0MB/s
-  - 罗马尼亚@0.0MB/s#2
-  - 拉脱维亚@0.0MB/s
-  - 丹麦@0.0MB/s
+  - 美国@0.02MB/s
+  - 美国@0.04MB/s
+  - 拉脱维亚@0.06MB/s
+  - 法国@0.04MB/s
+  - 新加坡@0.04MB/s
+  - 罗马尼亚@0.02MB/s
+  - 美国@0.04MB/s#2
+  - 法国@0.04MB/s#2
+  - 美国@0.04MB/s#3
+  - 立陶宛@0.04MB/s
+  - 罗马尼亚@0.02MB/s#2
+  - 拉脱维亚@0.03MB/s
+  - 丹麦@0.02MB/s
   - node_6069@0.4MB/s
-  - 法国@0.0MB/s#3
-  - 德国@0.0MB/s
-  - 罗马尼亚@0.0MB/s#3
-  - 荷兰@0.0MB/s
-  - 日本@0.0MB/s
-  - 法国@0.0MB/s#4
+  - 法国@0.04MB/s#3
+  - 德国@0.01MB/s
+  - 罗马尼亚@0.02MB/s#3
+  - 荷兰@0.04MB/s
+  - 日本@0.02MB/s
+  - 法国@0.03MB/s
   - 英国@0.2MB/s
-  - 荷兰@0.0MB/s#2
-  - 荷兰@0.0MB/s#3
+  - 荷兰@0.02MB/s
+  - 荷兰@0.03MB/s
   - 台湾@0.5MB/s
   - 韩国@0.4MB/s
   - 美国@0.2MB/s
   - 美国@0.2MB/s#2
   - node_6547@0.2MB/s
-  - 法国@0.0MB/s#5
-  - 美国@0.0MB/s#5
-  - 荷兰@0.0MB/s#4
-  - 法国@0.0MB/s#6
-  - 罗马尼亚@0.0MB/s#4
-  - 美国@0.0MB/s#6
-  - 罗马尼亚@0.0MB/s#5
+  - 法国@0.04MB/s#4
+  - 美国@0.04MB/s#4
+  - 荷兰@0.04MB/s#2
+  - 法国@0.01MB/s
+  - 罗马尼亚@0.03MB/s
+  - 美国@0.02MB/s#2
+  - 罗马尼亚@0.03MB/s#2
   - 荷兰@未连通
   - 墨西哥@未连通
   - 香港@未连通
@@ -619,35 +620,35 @@ proxy-groups:
   - node_6547@0.2MB/s
   - 英国@0.2MB/s
   - 美国@0.2MB/s
-  - 台湾@0.1MB/s
-  - 拉脱维亚@0.1MB/s
-  - 法国@0.0MB/s
-  - 法国@0.0MB/s#5
-  - 荷兰@0.0MB/s
-  - 法国@0.0MB/s#3
-  - 美国@0.0MB/s#2
-  - 美国@0.0MB/s#5
-  - 法国@0.0MB/s#2
-  - 荷兰@0.0MB/s#4
-  - 美国@0.0MB/s#4
-  - 立陶宛@0.0MB/s
-  - 美国@0.0MB/s#3
-  - 新加坡@0.0MB/s
-  - 拉脱维亚@0.0MB/s
-  - 罗马尼亚@0.0MB/s#5
-  - 法国@0.0MB/s#4
-  - 荷兰@0.0MB/s#3
-  - 罗马尼亚@0.0MB/s#4
-  - 美国@0.0MB/s
-  - 丹麦@0.0MB/s
-  - 荷兰@0.0MB/s#2
-  - 罗马尼亚@0.0MB/s
-  - 美国@0.0MB/s#6
-  - 罗马尼亚@0.0MB/s#3
-  - 日本@0.0MB/s
-  - 罗马尼亚@0.0MB/s#2
-  - 德国@0.0MB/s
-  - 法国@0.0MB/s#6
+  - 台湾@0.07MB/s
+  - 拉脱维亚@0.06MB/s
+  - 法国@0.04MB/s
+  - 法国@0.04MB/s#4
+  - 荷兰@0.04MB/s
+  - 法国@0.04MB/s#3
+  - 美国@0.04MB/s
+  - 美国@0.04MB/s#4
+  - 法国@0.04MB/s#2
+  - 荷兰@0.04MB/s#2
+  - 美国@0.04MB/s#3
+  - 立陶宛@0.04MB/s
+  - 美国@0.04MB/s#2
+  - 新加坡@0.04MB/s
+  - 拉脱维亚@0.03MB/s
+  - 罗马尼亚@0.03MB/s#2
+  - 法国@0.03MB/s
+  - 荷兰@0.03MB/s
+  - 罗马尼亚@0.03MB/s
+  - 美国@0.02MB/s
+  - 丹麦@0.02MB/s
+  - 荷兰@0.02MB/s
+  - 罗马尼亚@0.02MB/s
+  - 美国@0.02MB/s#2
+  - 罗马尼亚@0.02MB/s#3
+  - 日本@0.02MB/s
+  - 罗马尼亚@0.02MB/s#2
+  - 德国@0.01MB/s
+  - 法国@0.01MB/s
   - 荷兰@未连通
   - 墨西哥@未连通
   - 香港@未连通
