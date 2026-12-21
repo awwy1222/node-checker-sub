@@ -1,8 +1,8 @@
 # ============================================================
 #  本地实测节点订阅  (node-checker 自动生成,请勿手动修改)
 # ------------------------------------------------------------
-#  实测通过: 66 个   其中高速档: 2 个
-#  实测日期: 2026-12-21 18:57
+#  实测通过: 66 个   其中高速档: 3 个
+#  实测日期: 2026-12-21 19:00
 #
 #  节点名 = 地区@本机实测速率(地区按真实出口 IP 校正,速率是本机实测):
 #    香港@12.3MB/s     本机实测下载 98.4 Mbps(÷8 = 12.3 MB/s)
@@ -45,7 +45,7 @@ geox-url:
 geo-auto-update: false
 proxies:
 - type: anytls
-  name: 台湾@3.7MB/s
+  name: 台湾@7.8MB/s
   server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
@@ -53,7 +53,7 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 台湾@0.5MB/s
+- name: 台湾@4.2MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -61,7 +61,7 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 法国@0.1MB/s
+- name: 法国@0.09MB/s
   port: 443
   server: 103.82.101.43
   skip-cert-verify: true
@@ -71,13 +71,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 美国@2.2MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 法国@0.0MB/s
+- name: 法国@0.07MB/s
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
@@ -90,13 +84,19 @@ proxies:
   username: usereb7d
   password: c0a34a
   skip-cert-verify: false
-- name: 荷兰@0.07MB/s
+- name: 荷兰@0.06MB/s
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: 美国@1.7MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
 - type: hysteria
   name: 美国@0.3MB/s
   server: 137.175.82.42
@@ -111,7 +111,7 @@ proxies:
   up: 20
   down: 20
   auth-str: dongtaiwang.com
-- name: 荷兰@0.09MB/s
+- name: 荷兰@0.2MB/s
   port: 9002
   server: 84.17.47.147
   skip-cert-verify: true
@@ -119,24 +119,24 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 罗马尼亚@0.1MB/s
+- name: 罗马尼亚@0.08MB/s
   port: 9002
-  server: 193.176.84.31
+  server: 193.176.84.20
   skip-cert-verify: true
-  sni: www.bing.com
   tls: true
   type: http
-- name: 罗马尼亚@0.1MB/s#2
+- name: 罗马尼亚@0.1MB/s
   port: 9002
   server: 193.176.84.39
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: http
-- name: 罗马尼亚@0.1MB/s#3
+- name: 罗马尼亚@0.1MB/s#2
   port: 9002
-  server: 193.176.84.20
+  server: 193.176.84.31
   skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
 - name: 法国@0.01MB/s
@@ -629,7 +629,7 @@ proxies:
   server: 158.173.142.209
   type: ss
 - type: anytls
-  name: 台湾@TG1.1MB/s
+  name: 台湾@TG1.0MB/s
   server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
@@ -637,21 +637,22 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 罗马尼亚@TG0.1MB/s
-  port: 9002
-  server: 193.176.84.39
+- client-fingerprint: chrome
+  name: 香港@TG0.1MB/s
+  password: 2902c46c8493
+  port: 443
+  server: 56481.df6h451rh.xin
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: 美国@TG0.4MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
   tls: true
   type: http
-- name: 罗马尼亚@TG0.05MB/s
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 台湾@TG0.3MB/s
+- name: 台湾@TG0.4MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -660,7 +661,7 @@ proxies:
   type: anytls
   udp: true
 - type: hysteria
-  name: 美国@TG0.2MB/s
+  name: 美国@TG0.3MB/s
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -672,29 +673,23 @@ proxies:
   up: 20
   down: 20
   auth-str: dongtaiwang.com
-- name: 美国@TG0.8MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
 proxy-groups:
 - name: 🌐 可用节点
   type: select
   proxies:
   - ⚡ 高速节点
-  - 台湾@3.7MB/s
-  - 台湾@0.5MB/s
-  - 法国@0.1MB/s
-  - 美国@2.2MB/s
-  - 法国@0.0MB/s
+  - 台湾@7.8MB/s
+  - 台湾@4.2MB/s
+  - 法国@0.09MB/s
+  - 法国@0.07MB/s
   - 新加坡@0.1MB/s
-  - 荷兰@0.07MB/s
+  - 荷兰@0.06MB/s
+  - 美国@1.7MB/s
   - 美国@0.3MB/s
-  - 荷兰@0.09MB/s
+  - 荷兰@0.2MB/s
+  - 罗马尼亚@0.08MB/s
   - 罗马尼亚@0.1MB/s
   - 罗马尼亚@0.1MB/s#2
-  - 罗马尼亚@0.1MB/s#3
   - 法国@0.01MB/s
   - 美国@0.05MB/s
   - 美国@0.04MB/s
@@ -752,24 +747,25 @@ proxy-groups:
 - name: ⚡ 高速节点
   type: select
   proxies:
-  - 台湾@3.7MB/s
-  - 美国@2.2MB/s
+  - 台湾@7.8MB/s
+  - 台湾@4.2MB/s
+  - 美国@1.7MB/s
 - name: 🤖 AI 专用
   type: select
   proxies:
   - 🌐 可用节点
-  - 台湾@3.7MB/s
-  - 美国@2.2MB/s
-  - 台湾@0.5MB/s
+  - 台湾@7.8MB/s
+  - 台湾@4.2MB/s
+  - 美国@1.7MB/s
   - 美国@0.3MB/s
-  - 法国@0.1MB/s
-  - 罗马尼亚@0.1MB/s#3
-  - 罗马尼亚@0.1MB/s#2
+  - 荷兰@0.2MB/s
   - 新加坡@0.1MB/s
   - 罗马尼亚@0.1MB/s
-  - 荷兰@0.09MB/s
-  - 荷兰@0.07MB/s
-  - 法国@0.0MB/s
+  - 罗马尼亚@0.1MB/s#2
+  - 法国@0.09MB/s
+  - 罗马尼亚@0.08MB/s
+  - 法国@0.07MB/s
+  - 荷兰@0.06MB/s
   - 法国@0.01MB/s
   - 美国@0.05MB/s
   - 美国@0.04MB/s
@@ -828,12 +824,11 @@ proxy-groups:
   type: select
   proxies:
   - 🌐 可用节点
-  - 台湾@TG1.1MB/s
-  - 罗马尼亚@TG0.1MB/s
-  - 罗马尼亚@TG0.05MB/s
-  - 台湾@TG0.3MB/s
-  - 美国@TG0.2MB/s
-  - 美国@TG0.8MB/s
+  - 台湾@TG1.0MB/s
+  - 香港@TG0.1MB/s
+  - 美国@TG0.4MB/s
+  - 台湾@TG0.4MB/s
+  - 美国@TG0.3MB/s
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - DOMAIN-SUFFIX,lan,DIRECT
